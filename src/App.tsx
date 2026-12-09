@@ -8,6 +8,7 @@ import { makeDeck, distractors, type StudyMode } from "./lib/deck";
 import { boxAverage, clearProgress, dueCount, exportProgress, importProgress, writeGrade, type Grade } from "./lib/progress";
 import { gradeExposure, gradeLandmark } from "./lib/grade-cr";
 import "./App.css";
+import "./styles/pro-max.css";
 
 const landmarkIds=Object.keys(landmarkLabels) as Landmark[];
 const asset=(path:string)=>`${import.meta.env.BASE_URL}${path.replace(/^\/+/,"")}`;
