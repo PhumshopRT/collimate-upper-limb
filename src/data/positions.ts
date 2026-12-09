@@ -59,7 +59,8 @@ export const positions: Position[] = [
     "confusableWith": [
       "finger-pa",
       "finger-lateral"
-    ]
+    ],
+    "tipTh": "สไลด์ระบุว่านิยมถ่ายเป็น PA Oblique"
   },
   {
     "id": "finger-lateral",
@@ -182,7 +183,8 @@ export const positions: Position[] = [
       "thumb-ap",
       "thumb-pa",
       "thumb-lateral"
-    ]
+    ],
+    "tipTh": "สไลด์ระบุว่านิยมถ่ายเป็น PA Oblique"
   },
   {
     "id": "thumb-lateral",
@@ -270,7 +272,8 @@ export const positions: Position[] = [
     "confusableWith": [
       "both-hand-ap-oblique",
       "wrist-oblique"
-    ]
+    ],
+    "tipTh": "ในข้อความจัดท่า สไลด์เรียกภาพนี้ว่า Hand PA Oblique"
   },
   {
     "id": "hand-lateral",
@@ -301,7 +304,8 @@ export const positions: Position[] = [
       "hand-fan-lateral",
       "hand-lateral-extension",
       "hand-lateral-flexion"
-    ]
+    ],
+    "tipTh": "สไลด์ระบุอีกชื่อว่า Lateromedial projection"
   },
   {
     "id": "hand-fan-lateral",
@@ -424,7 +428,8 @@ export const positions: Position[] = [
     "confusableWith": [
       "hand-oblique",
       "wrist-oblique"
-    ]
+    ],
+    "tipTh": "เรียกอีกชื่อว่า BALL CATCHING; สไลด์ระบุว่าใช้ดูการอักเสบของกระดูกมือ เช่น rheumatoid arthritis"
   },
   {
     "id": "wrist-pa",
@@ -545,7 +550,8 @@ export const positions: Position[] = [
       "wrist-pa",
       "wrist-radial-deviation",
       "wrist-stecher"
-    ]
+    ],
+    "tipTh": "เรียกอีกชื่อว่า ulnar flexion; สไลด์ระบุว่าใช้ดู Scaphoid bone"
   },
   {
     "id": "wrist-radial-deviation",
@@ -576,7 +582,8 @@ export const positions: Position[] = [
       "wrist-pa",
       "wrist-ulnar-deviation",
       "wrist-stecher"
-    ]
+    ],
+    "tipTh": "เรียกอีกชื่อว่า radial flexion"
   },
   {
     "id": "wrist-stecher",
@@ -611,7 +618,8 @@ export const positions: Position[] = [
       "wrist-pa",
       "wrist-ulnar-deviation",
       "wrist-radial-deviation"
-    ]
+    ],
+    "tipTh": "เรียกอีกชื่อว่า PA axial projection / Stecher method; สไลด์ระบุว่าใช้ดู Scaphoid bone"
   },
   {
     "id": "wrist-carpal-tunnel",
@@ -642,7 +650,8 @@ export const positions: Position[] = [
       "photoClean": "/img/clean/wrist-carpal-tunnel.webp",
       "xray": "/img/xray/wrist-carpal-tunnel.webp"
     },
-    "confusableWith": []
+    "confusableWith": [],
+    "tipTh": "เรียกอีกชื่อว่า Wrist Tangential inferosuperior projection หรือ Gaynor-Hart method"
   },
   {
     "id": "forearm-ap",
@@ -727,7 +736,8 @@ export const positions: Position[] = [
     },
     "confusableWith": [
       "forearm-lateral"
-    ]
+    ],
+    "tipTh": "สไลด์ระบุว่าเป็น Lateromedial projection"
   },
   {
     "id": "elbow-ap",
@@ -835,7 +845,8 @@ export const positions: Position[] = [
     },
     "confusableWith": [
       "elbow-lateral"
-    ]
+    ],
+    "tipTh": "สไลด์ระบุว่าเป็น Lateromedial projection"
   },
   {
     "id": "elbow-oblique-lateral-rotation",
