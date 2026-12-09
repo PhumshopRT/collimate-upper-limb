@@ -23,7 +23,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/finger-pa.webp",
-      "photoClean": "/img/clean/finger-pa.webp"
+      "photoClean": "/img/clean/finger-pa.webp",
+      "xray": "/img/xray/finger-pa.webp"
     },
     "confusableWith": [
       "finger-oblique",
@@ -52,7 +53,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/finger-oblique.webp",
-      "photoClean": "/img/clean/finger-oblique.webp"
+      "photoClean": "/img/clean/finger-oblique.webp",
+      "xray": "/img/xray/finger-oblique.webp"
     },
     "confusableWith": [
       "finger-pa",
@@ -81,7 +83,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/finger-lateral.webp",
-      "photoClean": "/img/clean/finger-lateral.webp"
+      "photoClean": "/img/clean/finger-lateral.webp",
+      "xray": "/img/xray/finger-lateral.webp"
     },
     "confusableWith": [
       "finger-pa",
@@ -110,7 +113,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/thumb-ap.webp",
-      "photoClean": "/img/clean/thumb-ap.webp"
+      "photoClean": "/img/clean/thumb-ap.webp",
+      "xray": "/img/xray/thumb-ap.webp"
     },
     "confusableWith": [
       "thumb-pa",
@@ -140,7 +144,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/thumb-pa.webp",
-      "photoClean": "/img/clean/thumb-pa.webp"
+      "photoClean": "/img/clean/thumb-pa.webp",
+      "xray": "/img/xray/thumb-pa.webp"
     },
     "confusableWith": [
       "thumb-ap",
@@ -170,7 +175,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/thumb-oblique.webp",
-      "photoClean": "/img/clean/thumb-oblique.webp"
+      "photoClean": "/img/clean/thumb-oblique.webp",
+      "xray": "/img/xray/thumb-oblique.webp"
     },
     "confusableWith": [
       "thumb-ap",
@@ -200,7 +206,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/thumb-lateral.webp",
-      "photoClean": "/img/clean/thumb-lateral.webp"
+      "photoClean": "/img/clean/thumb-lateral.webp",
+      "xray": "/img/xray/thumb-lateral.webp"
     },
     "confusableWith": [
       "thumb-ap",
@@ -230,7 +237,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/hand-pa.webp",
-      "photoClean": "/img/clean/hand-pa.webp"
+      "photoClean": "/img/clean/hand-pa.webp",
+      "xray": "/img/xray/hand-pa.webp"
     },
     "confusableWith": []
   },
@@ -256,7 +264,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/hand-oblique.webp",
-      "photoClean": "/img/clean/hand-oblique.webp"
+      "photoClean": "/img/clean/hand-oblique.webp",
+      "xray": "/img/xray/hand-oblique.webp"
     },
     "confusableWith": [
       "both-hand-ap-oblique",
@@ -285,7 +294,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/hand-lateral.webp",
-      "photoClean": "/img/clean/hand-lateral.webp"
+      "photoClean": "/img/clean/hand-lateral.webp",
+      "xray": "/img/xray/hand-lateral.webp"
     },
     "confusableWith": [
       "hand-fan-lateral",
@@ -315,7 +325,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/hand-fan-lateral.webp",
-      "photoClean": "/img/clean/hand-fan-lateral.webp"
+      "photoClean": "/img/clean/hand-fan-lateral.webp",
+      "xray": "/img/xray/hand-fan-lateral.webp"
     },
     "confusableWith": [
       "hand-lateral",
@@ -345,7 +356,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/hand-lateral-extension.webp",
-      "photoClean": "/img/clean/hand-lateral-extension.webp"
+      "photoClean": "/img/clean/hand-lateral-extension.webp",
+      "xray": "/img/xray/hand-lateral-extension.webp"
     },
     "confusableWith": [
       "hand-lateral",
@@ -375,7 +387,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/hand-lateral-flexion.webp",
-      "photoClean": "/img/clean/hand-lateral-flexion.webp"
+      "photoClean": "/img/clean/hand-lateral-flexion.webp",
+      "xray": "/img/xray/hand-lateral-flexion.webp"
     },
     "confusableWith": [
       "hand-lateral",
@@ -405,7 +418,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/both-hand-ap-oblique.webp",
-      "photoClean": "/img/clean/both-hand-ap-oblique.webp"
+      "photoClean": "/img/clean/both-hand-ap-oblique.webp",
+      "xray": "/img/xray/both-hand-ap-oblique.webp"
     },
     "confusableWith": [
       "hand-oblique",
@@ -434,7 +448,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/wrist-pa.webp",
-      "photoClean": "/img/clean/wrist-pa.webp"
+      "photoClean": "/img/clean/wrist-pa.webp",
+      "xray": "/img/xray/wrist-pa.webp"
     },
     "confusableWith": [
       "wrist-ulnar-deviation",
@@ -465,7 +480,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/wrist-lateral.webp",
-      "photoClean": "/img/clean/wrist-lateral.webp"
+      "photoClean": "/img/clean/wrist-lateral.webp",
+      "xray": "/img/xray/wrist-lateral.webp"
     },
     "confusableWith": []
   },
@@ -492,7 +508,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/wrist-oblique.webp",
-      "photoClean": "/img/clean/wrist-oblique.webp"
+      "photoClean": "/img/clean/wrist-oblique.webp",
+      "xray": "/img/xray/wrist-oblique.webp"
     },
     "confusableWith": [
       "hand-oblique",
@@ -521,7 +538,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/wrist-ulnar-deviation.webp",
-      "photoClean": "/img/clean/wrist-ulnar-deviation.webp"
+      "photoClean": "/img/clean/wrist-ulnar-deviation.webp",
+      "xray": "/img/xray/wrist-ulnar-deviation.webp"
     },
     "confusableWith": [
       "wrist-pa",
@@ -551,7 +569,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/wrist-radial-deviation.webp",
-      "photoClean": "/img/clean/wrist-radial-deviation.webp"
+      "photoClean": "/img/clean/wrist-radial-deviation.webp",
+      "xray": "/img/xray/wrist-radial-deviation.webp"
     },
     "confusableWith": [
       "wrist-pa",
@@ -585,7 +604,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/wrist-stecher.webp",
-      "photoClean": "/img/clean/wrist-stecher.webp"
+      "photoClean": "/img/clean/wrist-stecher.webp",
+      "xray": "/img/xray/wrist-stecher.webp"
     },
     "confusableWith": [
       "wrist-pa",
@@ -619,7 +639,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/wrist-carpal-tunnel.webp",
-      "photoClean": "/img/clean/wrist-carpal-tunnel.webp"
+      "photoClean": "/img/clean/wrist-carpal-tunnel.webp",
+      "xray": "/img/xray/wrist-carpal-tunnel.webp"
     },
     "confusableWith": []
   },
@@ -645,7 +666,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/forearm-ap.webp",
-      "photoClean": "/img/clean/forearm-ap.webp"
+      "photoClean": "/img/clean/forearm-ap.webp",
+      "xray": "/img/xray/forearm-ap.webp"
     },
     "confusableWith": []
   },
@@ -671,7 +693,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/forearm-lateral.webp",
-      "photoClean": "/img/clean/forearm-lateral.webp"
+      "photoClean": "/img/clean/forearm-lateral.webp",
+      "xray": "/img/xray/forearm-lateral.webp"
     },
     "confusableWith": [
       "forearm-lateral-cross-table"
@@ -699,7 +722,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/forearm-lateral-cross-table.webp",
-      "photoClean": "/img/clean/forearm-lateral-cross-table.webp"
+      "photoClean": "/img/clean/forearm-lateral-cross-table.webp",
+      "xray": "/img/xray/forearm-lateral-cross-table.webp"
     },
     "confusableWith": [
       "forearm-lateral"
@@ -727,7 +751,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/elbow-ap.webp",
-      "photoClean": "/img/clean/elbow-ap.webp"
+      "photoClean": "/img/clean/elbow-ap.webp",
+      "xray": "/img/xray/elbow-ap.webp"
     },
     "confusableWith": [
       "elbow-ap-partial-flexion",
@@ -746,7 +771,8 @@ export const positions: Position[] = [
     "exposure": null,
     "images": {
       "photo": "/img/photo/elbow-ap-partial-flexion.webp",
-      "photoClean": "/img/clean/elbow-ap-partial-flexion.webp"
+      "photoClean": "/img/clean/elbow-ap-partial-flexion.webp",
+      "xray": "/img/xray/elbow-ap-partial-flexion.webp"
     },
     "confusableWith": [
       "elbow-ap",
@@ -776,7 +802,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/elbow-lateral.webp",
-      "photoClean": "/img/clean/elbow-lateral.webp"
+      "photoClean": "/img/clean/elbow-lateral.webp",
+      "xray": "/img/xray/elbow-lateral.webp"
     },
     "confusableWith": [
       "elbow-lateral-cross-table"
@@ -832,7 +859,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/elbow-oblique-lateral-rotation.webp",
-      "photoClean": "/img/clean/elbow-oblique-lateral-rotation.webp"
+      "photoClean": "/img/clean/elbow-oblique-lateral-rotation.webp",
+      "xray": "/img/xray/elbow-oblique-lateral-rotation.webp"
     },
     "confusableWith": [
       "elbow-ap",
@@ -862,7 +890,8 @@ export const positions: Position[] = [
     },
     "images": {
       "photo": "/img/photo/elbow-oblique-medial-rotation.webp",
-      "photoClean": "/img/clean/elbow-oblique-medial-rotation.webp"
+      "photoClean": "/img/clean/elbow-oblique-medial-rotation.webp",
+      "xray": "/img/xray/elbow-oblique-medial-rotation.webp"
     },
     "confusableWith": [
       "elbow-ap",

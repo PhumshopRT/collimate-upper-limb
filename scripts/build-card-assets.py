@@ -7,6 +7,10 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "raw"
 DEST = ROOT / "public" / "img"
 POSITIONS = ROOT / "src" / "data" / "positions.json"
+POSITIONS_TS = ROOT / "src" / "data" / "positions.ts"
+XRAY_INDEX = {9:1, 10:1, 11:1, 12:2, 13:1, 14:1, 15:2, 16:1, 17:2, 18:1,
+              19:2, 20:2, 21:2, 22:2, 23:2, 24:2, 25:1, 26:3, 27:3,
+              28:1, 29:2, 30:3, 31:1, 33:2, 34:2}
 
 def source_for(page: int, pose_id: str) -> Path:
     if pose_id == "forearm-ap": return RAW / "p26-img2.jpeg"
@@ -50,4 +54,26 @@ for position in positions:
         clean_image.thumbnail((1280, 1280), Image.Resampling.LANCZOS)
     clean_image.save(clean, "WEBP", quality=88, method=6)
 
+    xray = None
+    if page in (5, 6, 7):
+        composite = Image.open(RAW / f"p{page:02d}-img0.jpeg").convert("RGB")
+        left = round(composite.width * .255); right = round(composite.width * .50)
+        xray = composite.crop((left, 400, right, composite.height))
+    elif page == 8:
+        composite = Image.open(RAW / "p08-img0.jpeg").convert("RGB")
+        xray = composite.crop((500, 0, composite.width, composite.height))
+    elif page in XRAY_INDEX:
+        idx = XRAY_INDEX[page]
+        xray_path = RAW / f"p{page:02d}-img{idx}.jpeg"
+        if not xray_path.exists(): xray_path = RAW / f"p{page:02d}-img{idx}.png"
+        if xray_path.exists(): xray = Image.open(xray_path).convert("RGB")
+    if xray is not None:
+        xray.thumbnail((1280, 1280), Image.Resampling.LANCZOS)
+        xray_out = DEST / "xray" / f"{pose_id}.webp"
+        xray_out.parent.mkdir(parents=True, exist_ok=True)
+        xray.save(xray_out, "WEBP", quality=88, method=6)
+        position["images"]["xray"] = f"/img/xray/{pose_id}.webp"
+
 print(f"Built {len(positions)} positioning images in {DEST}")
+POSITIONS.write_text(json.dumps(positions, ensure_ascii=False, indent=2), encoding="utf-8")
+POSITIONS_TS.write_text("import type { Position } from './types';\n\nexport const positions: Position[] = " + json.dumps(positions, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")

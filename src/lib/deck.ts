@@ -9,8 +9,13 @@ export interface StudyCard { position: Position; mode: CardMode; scenario?:Scena
 const shuffle = <T,>(a:T[]) => [...a].sort(()=>Math.random()-.5);
 export function distractors(target: Position) {
   const group=confusableGroups.find(g=>(g as readonly string[]).includes(target.id)) ?? [];
-  const nearby=positions.filter(p=>p.id!==target.id && ((group as readonly string[]).includes(p.id) || p.region===target.region));
-  return shuffle(nearby).slice(0,3).map(p=>p.id).concat(shuffle(positions.filter(p=>p.id!==target.id && !nearby.includes(p))).slice(0,Math.max(0,3-nearby.length)).map(p=>p.id)).slice(0,3).map(id=>positions.find(p=>p.id===id)!);
+  const groupIds=group as readonly string[];
+  const adjacent:Record<string,string[]>={finger:["thumb"],thumb:["finger","hand"],hand:["thumb","wrist"],wrist:["hand","forearm"],forearm:["wrist","elbow"],elbow:["forearm"]};
+  const inGroup=positions.filter(p=>p.id!==target.id&&groupIds.includes(p.id));
+  const sameRegion=positions.filter(p=>p.id!==target.id&&p.region===target.region&&!groupIds.includes(p.id));
+  const adjacentRegion=positions.filter(p=>p.id!==target.id&&adjacent[target.region]?.includes(p.region));
+  const candidates=[...shuffle(inGroup),...shuffle(sameRegion),...shuffle(adjacentRegion)];
+  return candidates.filter((p,i,a)=>a.findIndex(x=>x.id===p.id)===i).slice(0,3);
 }
 export function makeDeck(mode:StudyMode, region="all", count=20, wrongOnly=false):StudyCard[] {
   const progress=readProgress();
