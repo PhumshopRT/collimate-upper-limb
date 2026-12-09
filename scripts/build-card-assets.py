@@ -23,7 +23,8 @@ for position in positions:
     page, pose_id = position["page"], position["id"]
     image = Image.open(source_for(page, pose_id)).convert("RGB")
     if page in (5, 6, 7):
-        image = image.crop((0, 70, image.width, 398))
+        photo_bottom = {5: 398, 6: 340, 7: 350}[page]
+        image = image.crop((0, 70, image.width, photo_bottom))
     elif page == 8:
         image = image.crop((0, 0, 480, image.height))
     elif page == 30:
@@ -58,7 +59,8 @@ for position in positions:
     if page in (5, 6, 7):
         composite = Image.open(RAW / f"p{page:02d}-img0.jpeg").convert("RGB")
         left = round(composite.width * .255); right = round(composite.width * .50)
-        xray = composite.crop((left, 400, right, composite.height))
+        xray_top = {5: 400, 6: 342, 7: 352}[page]
+        xray = composite.crop((left, xray_top, right, composite.height))
     elif page == 8:
         composite = Image.open(RAW / "p08-img0.jpeg").convert("RGB")
         xray = composite.crop((500, 0, composite.width, composite.height))
