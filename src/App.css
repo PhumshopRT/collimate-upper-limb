@@ -62,3 +62,16 @@
 @media(hover:none){
   .button:hover,.mode-card:hover,.zone-card:hover,.atlas-card:hover{transform:none}
 }
+
+.order-choice{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 16px;padding:12px 14px;border:1px solid var(--line);background:#10151b}
+.order-choice>div:first-child{min-width:110px}
+.order-choice strong{display:block;color:var(--ink-2);font-size:12px;font-weight:500}
+.order-toggle{display:grid;grid-template-columns:repeat(2,minmax(120px,1fr));gap:4px;padding:3px;border:1px solid var(--line);background:#0d1015}
+.order-toggle button{min-height:40px;padding:6px 12px;border:1px solid transparent;background:transparent;color:var(--ink-3);font-size:12px;cursor:pointer;white-space:nowrap}
+.order-toggle button.selected{border-color:#70562e;background:#ffb54712;color:var(--collimator)}
+@media(max-width:680px){
+  .order-choice{align-items:stretch;flex-direction:column;gap:9px;padding:12px}
+  .order-choice>div:first-child{display:flex;justify-content:space-between;align-items:center}
+  .order-toggle{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .order-toggle button{padding-inline:8px;font-size:11px}
+}
