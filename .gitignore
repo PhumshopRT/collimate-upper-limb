@@ -1,0 +1,10 @@
+node_modules/
+dist/
+source/
+raw/
+.vite/
+.DS_Store
+.playwright-cli/
+.env
+.env.*
+*.tsbuildinfo

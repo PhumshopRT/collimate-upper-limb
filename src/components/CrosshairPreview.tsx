@@ -1,0 +1,1 @@
+export default function CrosshairPreview(){return <div className="crosshair-demo"><div className="field"><span className="arm-shape"/><i className="aim-v"/><i className="aim-h"/><b className="aim-ring"/><em>CR TARGET</em></div><p className="eyebrow">LIGHT FIELD · CROSSHAIR</p></div>}

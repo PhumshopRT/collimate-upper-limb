@@ -1,0 +1,15 @@
+import FilmFrame from "../components/FilmFrame";
+import KvpLadder from "../components/KvpLadder";
+import ExposureConsole from "../components/ExposureConsole";
+import CrosshairPreview from "../components/CrosshairPreview";
+import StatusBadge from "../components/StatusBadge";
+import { positions } from "../data/positions";
+import styles from "./Dev.module.css";
+function Mark(){return <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="5" width="30" height="30" rx="2"/><path d="M20 2v36M2 20h36M13 20h14M20 13v14"/></svg>}
+export default function Dev(){return <main className={styles.page}>
+<header className={styles.header}><div className={styles.brand}><div className={styles.logo}><Mark/></div><div><span className="eyebrow">RADIOGRAPHIC POSITIONING</span><h1 className="display">COLLIMATE</h1></div></div><div className={styles.headerRight}><span className={styles.phase}>PHASE 01 · DESIGN SYSTEM</span><span className="mono">30 POSITIONS / 6 REGIONS</span></div></header>
+<section className={styles.hero}><div><p className="eyebrow">FILM ROOM / REVIEW DECK</p><h2 className="display">ห้องอ่านฟิล์ม<br/><span>ตอนดึก</span></h2><p>มองภาพให้ชัด จัดจุดให้ตรง แล้วค่อยกด expose</p></div><div className={styles.heroMark}><Mark/><span className="mono">SID 40″ · NO GRID</span></div></section>
+<div className={styles.devGrid}><section className={styles.primary}><div className={styles.sectionHead}><div><span className="eyebrow">01 / FILM FRAME</span><h3>ตัวอย่างการ์ดพลิก</h3></div><span className="mono">450 ms · REDUCED MOTION</span></div><FilmFrame/><div className={styles.legend}><span><i className={styles.amberDot}/> คำถามจากภาพ</span><span><i className={styles.boxDot}/> เฉลยบน viewbox</span><button>ไม่รู้</button><button className={styles.soft}>เกือบ</button><button className={styles.solid}>รู้แล้ว</button></div></section><aside className={styles.side}><ExposureConsole/><div className={styles.ladderPanel}><div className={styles.sectionHead}><div><span className="eyebrow">KVP LADDER</span><h3>บันไดค่า kVp</h3></div><span className="mono">01—09</span></div><KvpLadder/></div></aside></div>
+<section className={styles.lowerGrid}><div className={styles.panel}><div className={styles.sectionHead}><div><span className="eyebrow">02 / CR TARGET</span><h3>กากบาท collimator</h3></div></div><CrosshairPreview/><div className={styles.statusRow}><StatusBadge>✓ ตรงจุด</StatusBadge><StatusBadge kind="miss">× พลาด</StatusBadge><span className="mono">≤ r / &gt; 2r</span></div></div><div className={styles.panel}><div className={styles.sectionHead}><div><span className="eyebrow">03 / DATA MAP</span><h3>ขอบเขตชุดทบทวน</h3></div></div><div className={styles.regionList}>{["finger","thumb","hand","wrist","forearm","elbow"].map((region)=><div key={region}><span>{region}</span><b className="number">{String(positions.filter(p=>p.region===region).length).padStart(2,"0")}</b></div>)}</div><p className={styles.note}>รูปคำถามจะใส่หลัง crop ภาพจาก raw/ ให้สะอาด</p></div></section>
+<footer className={styles.footer}><span>COLLIMATE · UPPER LIMB POSITIONING</span><span className="mono">DESIGN REVIEW / PHASE 01</span><a href="/dev">/dev</a></footer>
+</main>}
