@@ -520,6 +520,98 @@ select:focus-visible {
   font-size: 14px;
 }
 
+.position-answer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.position-answer-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #ffffff1b;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #182330, #121a24);
+}
+
+.position-answer-card .eyebrow {
+  color: var(--good);
+}
+
+.position-answer-card h2 {
+  margin: 8px 0;
+  color: var(--ink);
+  font: 600 20px/1.35 var(--font-display);
+}
+
+.position-answer-card p {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.position-cr-angle {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 11px 12px;
+  border: 1px solid #75d9b155;
+  border-radius: 10px;
+  background: #75d9b110;
+}
+
+.position-cr-angle span {
+  color: var(--ink-3);
+  font-size: 12px;
+}
+
+.position-cr-angle strong {
+  color: var(--good);
+  font-size: 14px;
+}
+
+.position-exposure-values {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.position-exposure-values > div {
+  min-width: 0;
+  padding: 10px 8px;
+  border: 1px solid #ffffff16;
+  border-radius: 10px;
+  background: #0e151d88;
+}
+
+.position-exposure-values span {
+  display: block;
+  color: var(--ink-3);
+  font: 10px/1.4 var(--font-mono);
+}
+
+.position-exposure-values strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.position-answer-card .position-no-exposure {
+  padding: 12px;
+  border: 1px dashed #ffffff35;
+  border-radius: 10px;
+  color: var(--ink-3);
+}
+
 .position-rating {
   display: grid;
   grid-template-columns: minmax(150px, .8fr) 1.5fr;
@@ -875,6 +967,19 @@ select:focus-visible {
 
   .position-instruction p {
     font-size: 15px;
+  }
+
+  .position-answer-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .position-answer-card {
+    padding: 17px;
+  }
+
+  .position-exposure-values {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .position-rating {
