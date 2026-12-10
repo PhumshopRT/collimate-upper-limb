@@ -3,8 +3,8 @@ import { confusableGroups } from "../data/confusables";
 import { scenarios, type Scenario } from "../data/scenarios";
 import { readProgress } from "./progress";
 import type { Position } from "../data/types";
-export type StudyMode = "A" | "B" | "C" | "MIX";
-export type CardMode = "A" | "B" | "C" | "S";
+export type StudyMode = "A" | "B" | "C" | "P" | "MIX";
+export type CardMode = "A" | "B" | "C" | "P" | "S";
 export interface StudyCard { position: Position; mode: CardMode; scenario?:Scenario }
 const shuffle = <T,>(a:T[]) => {
   const copy = [...a];
@@ -28,7 +28,10 @@ export function makeDeck(mode:StudyMode, region="all", count=20, wrongOnly=false
   const progress=readProgress();
   const all=positions.filter(p=>region==="all" || p.region===region);
   let cards:StudyCard[]=[];
-  if(mode==="MIX") {
+  if(mode==="P") {
+    // Name-first pose recall always covers all 30 course positions in random order.
+    return shuffle(positions.map(position=>({position,mode:"P" as CardMode})));
+  } else if(mode==="MIX") {
     const candidates:StudyCard[]=all.flatMap(position=>(["A","B","C"] as CardMode[]).filter(m=>m==="A" || (position.cr && position.exposure)).map(mode=>({position,mode})));
     const bonus:StudyCard[]=shuffle(scenarios.filter(s=>region==="all"||s.region===region)).map(s=>({position:positions.find(p=>p.id===s.positionId)!,mode:"S" as CardMode,scenario:s}));
     const ordered=randomize?shuffle([...candidates,...bonus]):[...candidates,...bonus];
