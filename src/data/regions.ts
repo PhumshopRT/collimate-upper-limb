@@ -8,4 +8,9 @@ export const regions: RegionInfo[] = [
   { id: "wrist", label: "Wrist", first: 15, last: 21 },
   { id: "forearm", label: "Forearm", first: 22, last: 24 },
   { id: "elbow", label: "Elbow", first: 25, last: 30 },
+  { id: "humerus", label: "Humerus", first: 31, last: 33 },
+  { id: "shoulder", label: "Shoulder", first: 34, last: 46 },
+  { id: "scapula", label: "Scapula", first: 47, last: 49 },
+  { id: "clavicle", label: "Clavicle", first: 50, last: 52 },
+  { id: "ac-joint", label: "AC Joint", first: 53, last: 54 },
 ];

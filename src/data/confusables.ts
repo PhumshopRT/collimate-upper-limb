@@ -7,4 +7,12 @@ export const confusableGroups = [
   ["forearm-lateral", "forearm-lateral-cross-table"],
   ["elbow-ap", "elbow-ap-partial-flexion", "elbow-oblique-lateral-rotation", "elbow-oblique-medial-rotation"],
   ["elbow-lateral", "elbow-lateral-cross-table"],
+  ["humerus-ap", "humerus-lateral", "humerus-lateral-cross-table"],
+  ["shoulder-ap-external-rotation", "shoulder-ap-neutral-rotation", "shoulder-ap-internal-rotation"],
+  ["shoulder-stryker-notch", "shoulder-ap-axial"],
+  ["shoulder-lateral-transcapular", "shoulder-lateral-outlet", "shoulder-reverse-lateral-transcapular", "shoulder-lateral-transthoracic", "scapula-lateral"],
+  ["shoulder-axillary-superoinferior", "shoulder-axillary-inferosuperior", "shoulder-west-point", "shoulder-clements-modification"],
+  ["scapula-ap", "scapula-lateral", "scapula-tangential"],
+  ["clavicle-ap", "clavicle-pa", "clavicle-ap-axial"],
+  ["ac-joint-ap", "ac-joint-ap-axial"],
 ] as const;

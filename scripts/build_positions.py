@@ -95,7 +95,7 @@ for section,pid,page_no,region,name,landmark,expected_kvp in rows:
         if pid in angles:cr["angle"]=angles[pid]
     conf=[g for g in groups if pid in g]
     position={
-      "id":pid,"section":section,"page":page_no,"region":region,"name":name,
+      "id":pid,"chapter":"1.1","section":section,"page":page_no,"region":region,"name":name,
       "positioningTh":positioning,
       "cr":cr,"exposure":exposure,
       "images":{"photo":f"/img/photo/p{page_no:02d}-{pid}.webp","photoClean":f"/img/clean/p{page_no:02d}-{pid}.webp","xray":f"/img/xray/p{page_no:02d}-{pid}.webp"},

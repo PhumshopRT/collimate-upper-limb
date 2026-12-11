@@ -7,7 +7,7 @@ OUT = ROOT / "raw"
 OUT.mkdir(exist_ok=True)
 
 doc = pymupdf.open(PDF)
-for pno in range(4, 34):  # PDF pages 5-34, inclusive
+for pno in range(4, 57):  # PDF pages 5-57, inclusive; pages 58-59 are blank
     page = doc[pno]
     for i, image_ref in enumerate(page.get_images(full=True)):
         extracted = doc.extract_image(image_ref[0])
