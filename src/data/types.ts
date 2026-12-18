@@ -1,4 +1,10 @@
-export type Chapter = "1.1" | "1.2" | "lower-1.1" | "lower-1.2";
+export type Chapter =
+  | "1.1"
+  | "1.2"
+  | "lower-1.1"
+  | "lower-1.2"
+  | "jartee-lower-1.1"
+  | "jartee-lower-1.2";
 export type Region =
   | "finger"
   | "thumb"
@@ -61,7 +67,15 @@ export type Landmark =
   | "half-inch-below-patella-apex"
   | "one-inch-below-medial-epicondyle"
   | "intercondylar-fossa"
-  | "mid-femur";
+  | "mid-femur"
+  | "mtp"
+  | "ip-big-pip-2nd"
+  | "pip-3-5-toe"
+  | "medial-malleolus"
+  | "half-inch-above-lateral-malleolus"
+  | "one-inch-below-lateral-epicondyle"
+  | "patellofemoral-joint"
+  | "popliteal-crease";
 
 export interface BeamAngle {
   deg: string;
@@ -99,6 +113,7 @@ export interface Position {
     photo: string;
     photoClean?: string;
     crDiagram?: string;
+    referenceDiagram?: string;
     xray?: string;
     kind?: "photo" | "diagram" | "xray" | "composite";
   };

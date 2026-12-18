@@ -43,6 +43,14 @@ export const landmarkLabels: Record<Landmark, string> = {
   "one-inch-below-medial-epicondyle": "1 นิ้วใต้ Medial epicondyle",
   "intercondylar-fossa": "แอ่งข้อเข่า (Intercondylar fossa)",
   "mid-femur": "กึ่งกลางกระดูกต้นขา (Mid-femur)",
+  mtp: "MTP joint (ข้อต่อ Metatarsal – Proximal phalanx)",
+  "ip-big-pip-2nd": "IP joint (นิ้วโป้ง) / PIP joint (นิ้วที่ 2)",
+  "pip-3-5-toe": "PIP joint ของนิ้วเท้าที่ 3–5",
+  "medial-malleolus": "ตาตุ่มด้านใน (Medial malleolus)",
+  "half-inch-above-lateral-malleolus": "เหนือตาตุ่มด้านนอก 0.5 นิ้ว",
+  "one-inch-below-lateral-epicondyle": "1 นิ้วใต้ Lateral epicondyle",
+  "patellofemoral-joint": "ข้อต่อ Patellofemoral joint",
+  "popliteal-crease": "รอยพับข้อเข่า (Popliteal crease)",
 };
 
 export const lowerLandmarkIds = new Set<Landmark>([
@@ -59,4 +67,12 @@ export const lowerLandmarkIds = new Set<Landmark>([
   "one-inch-below-medial-epicondyle",
   "intercondylar-fossa",
   "mid-femur",
+  "mtp",
+  "ip-big-pip-2nd",
+  "pip-3-5-toe",
+  "medial-malleolus",
+  "half-inch-above-lateral-malleolus",
+  "one-inch-below-lateral-epicondyle",
+  "patellofemoral-joint",
+  "popliteal-crease",
 ]);

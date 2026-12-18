@@ -3113,5 +3113,1947 @@ export const positions: Position[] = [
       "kind": "photo",
       "xray": "/img/xray/lower-1-2-lower-femur-lateral.webp"
     }
+  },
+  {
+    "id": "jartee-toe-ap",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.1.1",
+    "page": 23,
+    "referencePages": [
+      23,
+      24
+    ],
+    "region": "toe",
+    "name": "Toe AP (1st–5th & Big Toe)",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่ง ชันเข่าขึ้น วางนิ้วเท้าข้างที่เจ็บลงในท่าตรงบนฟิล์มเอกซเรย์ ส่วนของนิ้วเท้าทุกนิ้วเหยียดตรงและแยกออกจากกันเล็กน้อย ให้แนวแกนกลางของนิ้วขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Metatarsophalangeal joint (ข้อต่อระหว่าง Metatarsal bone ต่อกับ Proximal phalange) ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "mtp"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 40,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "PDF หน้า 23–24 (เอกสารหน้า 22–23) แสดงทั้ง 1st–5th Toe AP และ Big Toe AP",
+    "confusableWith": [
+      "jartee-toe-ap-axial",
+      "jartee-toe-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-toe-ap.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-toe-ap.webp"
+    }
+  },
+  {
+    "id": "jartee-toe-ap-axial",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.1.2",
+    "page": 25,
+    "region": "toe",
+    "name": "Toe AP Axial (15°)",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่ง ชันเข่าขึ้น วางนิ้วเท้าข้างที่เจ็บลงในท่าตรงบนฟิล์มเอกซเรย์ ส่วนของนิ้วเท้าทุกนิ้วเหยียดตรงและแยกออกจากกันเล็กน้อย ให้แนวแกนกลางของนิ้วขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์ (ท่านี้จะเห็น Proximal & Distal interphalangeal joint และ MTP joint ได้ชัดเจน)",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Metatarsophalangeal joint (ข้อต่อระหว่าง Metatarsal bone ต่อกับ Proximal phalange) โดยเอียงหลอดเอกซเรย์ทำมุม 15° ไปทางข้อเท้า",
+      "landmarks": [
+        "mtp"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "15",
+        "toward": "ankle"
+      }
+    },
+    "exposure": {
+      "kVp": 40,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-toe-ap",
+      "jartee-toe-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-toe-ap-axial.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-toe-ap-axial.webp"
+    }
+  },
+  {
+    "id": "jartee-toe-oblique",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.1.3",
+    "page": 26,
+    "region": "toe",
+    "name": "Toe Oblique (Medial 30–45°)",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่ง ชันเข่าขึ้น วางนิ้วเท้าข้างที่เจ็บลงในท่าตรงบนฟิล์มเอกซเรย์ จากนั้นเอียงเท้าและฝ่าเท้าเข้าหาลำตัวจนเท้าเอียงทำมุม 30–45° ส่วนของนิ้วเท้าทุกนิ้วเหยียดตรงและแยกออกจากกันเล็กน้อย ให้แนวแกนกลางของนิ้วขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Metatarsophalangeal joint (ข้อต่อระหว่าง Metatarsal bone ต่อกับ Proximal phalange) ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "mtp"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 42,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-toe-ap",
+      "jartee-toe-ap-axial"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-toe-oblique.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-toe-oblique.webp"
+    }
+  },
+  {
+    "id": "jartee-toe-big-2nd-lateral",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.1.4",
+    "page": 27,
+    "region": "toe",
+    "name": "Big Toe – Second Toe Lateral",
+    "positioningTh": "ถ่ายแบบ Lateromedial projection ให้ผู้ป่วยนั่งหรือนอนตะแคงข้าง จากนั้นตะแคงฝ่าเท้าด้านในชิดแผ่นรับภาพ เหยียดนิ้วที่ต้องการดู ใช้อุปกรณ์โปร่งรังสีแยกนิ้ว (เช่น เทป ผ้าก๊อซ ไม้ไอศกรีม ไม้กดลิ้น ไม้บรรทัดพลาสติก เชือก) เพื่อป้องกันการซ้อนทับ ให้แนวแกนกลางของนิ้วขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Interphalangeal joint ของ Big toe หรือ Proximal interphalangeal joint ของ Second toe ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "ip-big-pip-2nd"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 42,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-toe-3rd-5th-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-toe-big-2nd-lateral.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-toe-big-2nd-lateral.webp"
+    }
+  },
+  {
+    "id": "jartee-toe-3rd-5th-lateral",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.1.5",
+    "page": 28,
+    "region": "toe",
+    "name": "3rd–5th Toe Lateral",
+    "positioningTh": "ถ่ายแบบ Mediolateral projection ให้ผู้ป่วยนั่งหรือนอนตะแคงข้างที่เจ็บ จากนั้นตะแคงฝ่าเท้าด้านนอกชิดแผ่นรับภาพ เหยียดนิ้วที่ต้องการดู ใช้อุปกรณ์แยกนิ้วเพื่อป้องกันการซ้อนทับ ให้แนวแกนกลางของนิ้วขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Proximal interphalangeal joint ของนิ้วที่ 3–5 ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "pip-3-5-toe"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 42,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-toe-big-2nd-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-toe-3rd-5th-lateral.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-toe-3rd-5th-lateral.webp"
+    }
+  },
+  {
+    "id": "jartee-sesamoid-lewis",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.2.1",
+    "page": 29,
+    "referencePages": [
+      29,
+      30
+    ],
+    "region": "foot",
+    "name": "Sesamoid Tangential (Lewis Method)",
+    "positioningTh": "ให้ผู้ป่วยนอนคว่ำบนเตียง กระดกข้อเท้าลงเล็กน้อย ส่วนนิ้วหัวแม่เท้ากระดกขึ้นให้แนบชิดแผ่นรับภาพ",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ First metatarsophalangeal joint ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "mtp1"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 42,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "สไลด์หน้า 29–30 สอน Sesamoid bone tangential projection คู่กันทั้ง Lewis และ Holly method",
+    "confusableWith": [
+      "jartee-sesamoid-holly",
+      "jartee-sesamoid-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-sesamoid-lewis.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-1-jartee-sesamoid-lewis.webp",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-sesamoid-lewis.webp"
+    }
+  },
+  {
+    "id": "jartee-sesamoid-holly",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.2.1",
+    "page": 30,
+    "referencePages": [
+      29,
+      30
+    ],
+    "region": "foot",
+    "name": "Sesamoid Tangential (Holly Method)",
+    "positioningTh": "ให้ผู้ป่วยนั่งหรือนอนหงายบนเตียง เหยียดขาตรง กระดกข้อเท้าลง ส่วนนิ้วหัวแม่เท้ากระดกขึ้น อาจใช้เชือกหรือผ้าคล้องนิ้วเท้าทั้งห้าแล้วดึงเพื่อแยกนิ้วเท้าออกไม่ให้บัง Sesamoid bone ให้ส่วนหลังของกระดูกส้นเท้าแนบชิดแผ่นรับภาพ ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ First metatarsophalangeal joint ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "mtp1"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 42,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-sesamoid-lewis",
+      "jartee-sesamoid-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-sesamoid-holly.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-1-jartee-sesamoid-holly.webp",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-sesamoid-holly.webp"
+    }
+  },
+  {
+    "id": "jartee-sesamoid-lateral",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.2.2",
+    "page": 31,
+    "region": "foot",
+    "name": "Sesamoid Bone Lateral (Causton Method)",
+    "positioningTh": "ถ่ายแบบ Lateromedial tangential projection (Causton method) ให้ผู้ป่วยนั่งหรือนอนตะแคงข้าง จากนั้นตะแคงฝ่าเท้าด้านในให้ชิดแผ่นรับภาพ กระดกนิ้วหัวแม่เท้าขึ้นเล็กน้อย ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ First metatarsophalangeal joint หรือบริเวณจุดนูนที่สุดที่คลำได้ใต้ฝ่าเท้า โดยเอียงหลอดเอกซเรย์ทำมุม 40° ไปทางส้นเท้า",
+      "landmarks": [
+        "mtp1"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "40",
+        "toward": "heel"
+      }
+    },
+    "exposure": {
+      "kVp": 42,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-sesamoid-lewis",
+      "jartee-sesamoid-holly"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-sesamoid-lateral.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-1-jartee-sesamoid-lateral.webp",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-sesamoid-lateral.webp"
+    }
+  },
+  {
+    "id": "jartee-foot-ap",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.3.1",
+    "page": 32,
+    "region": "foot",
+    "name": "Foot AP",
+    "positioningTh": "ถ่ายแบบ Dorsoplantar projection ให้ผู้ป่วยนอนหรือนั่ง ชันเข่าขึ้นวางเท้าข้างที่เจ็บลงในท่าตรงบนฟิล์มเอกซเรย์ ส่วนของนิ้วเท้าทุกนิ้วเหยียดตรงและแยกออกจากกันเล็กน้อย ให้แนวแกนกลางของฝ่าเท้าขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Base of 3rd metatarsal bone ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 42,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-foot-ap-axial",
+      "jartee-foot-ap-standing"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-foot-ap.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-foot-ap.webp"
+    }
+  },
+  {
+    "id": "jartee-foot-ap-axial",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.3.2",
+    "page": 33,
+    "region": "foot",
+    "name": "Foot AP Axial (10°)",
+    "positioningTh": "ถ่ายแบบ Dorsoplantar projection ให้ผู้ป่วยนอนหรือนั่ง ชันเข่าขึ้นวางเท้าข้างที่เจ็บลงในท่าตรงบนฟิล์มเอกซเรย์ ส่วนของนิ้วเท้าทุกนิ้วเหยียดตรงและแยกออกจากกันเล็กน้อย ให้แนวแกนกลางของฝ่าเท้าขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์ (ท่านี้จะเห็นข้อต่อในเท้าได้ชัดเจนขึ้น)",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Base of 3rd metatarsal bone โดยเอียงหลอดเอกซเรย์ทำมุม 10° ไปทางข้อเท้า",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "10",
+        "toward": "ankle"
+      }
+    },
+    "exposure": {
+      "kVp": 42,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "ภาพที่ได้เห็นกระดูกนิ้วเท้า ฝ่าเท้า ข้อเท้า ส่วนปลายของ Tibia และ Fibula รวมถึงข้อต่อบริเวณเท้าและ Soft tissue",
+    "confusableWith": [
+      "jartee-foot-ap",
+      "jartee-foot-ap-standing"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-foot-ap-axial.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-foot-ap-axial.webp"
+    }
+  },
+  {
+    "id": "jartee-foot-ap-standing",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.3.3",
+    "page": 34,
+    "region": "foot",
+    "name": "Foot AP Standing (Weight Bearing)",
+    "positioningTh": "เป็นการยืนลงน้ำหนักที่เท้า มักถ่ายในผู้ป่วย Flat Foot · ถ่ายแบบ Dorsoplantar projection ให้ผู้ป่วยยืนขึ้นวางเท้าข้างที่เจ็บลงในท่าตรงบนฟิล์มเอกซเรย์ ส่วนของนิ้วเท้าทุกนิ้วเหยียดตรงและแยกออกจากกันเล็กน้อย ให้แนวแกนกลางของฝ่าเท้าขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Base of 3rd metatarsal bone โดยเอียงหลอดเอกซเรย์ทำมุม 15° ไปทางส้นเท้า",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "15",
+        "toward": "heel"
+      }
+    },
+    "exposure": {
+      "kVp": 42,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-foot-ap",
+      "jartee-foot-ap-axial"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-foot-ap-standing.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-foot-ap-standing.webp"
+    }
+  },
+  {
+    "id": "jartee-foot-medial-oblique",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.3.4",
+    "page": 35,
+    "referencePages": [
+      35,
+      36
+    ],
+    "region": "foot",
+    "name": "Foot Medial Oblique (30–45°)",
+    "positioningTh": "โดยทั่วไปถ้าแพทย์สั่ง Foot Oblique ให้ถ่ายท่า Medial oblique · ให้ผู้ป่วยนอนหรือนั่ง ชันเข่าข้างที่เจ็บขึ้น วางเท้าในท่าตรงลงบนฟิล์มเอกซเรย์ หมุนเท้าเข้าด้านในจนเท้าทำมุม 30–45° กับฟิล์ม ส่วนของนิ้วเท้าทุกนิ้วเหยียดตรง ให้แนวแกนกลางของฝ่าเท้าขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Base of 3rd metatarsal bone ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 44,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-foot-lateral-oblique",
+      "jartee-foot-lateral",
+      "jartee-foot-lateral-standing"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-foot-medial-oblique.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-foot-medial-oblique.webp"
+    }
+  },
+  {
+    "id": "jartee-foot-lateral-oblique",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.3.4",
+    "page": 35,
+    "referencePages": [
+      35,
+      36
+    ],
+    "region": "foot",
+    "name": "Foot Lateral Oblique (30–45°)",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่ง ชันเข่าขึ้นวางเท้าข้างที่เจ็บลงในท่าตรงบนฟิล์มเอกซเรย์ หมุนเท้าเข้าด้านนอกจนกระทั่งฝ่าเท้าทำมุม 30–45° กับฟิล์ม ส่วนของนิ้วเท้าทุกนิ้วเหยียดตรง ให้แนวแกนกลางของฝ่าเท้าขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Base of 3rd metatarsal bone ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 44,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-foot-medial-oblique",
+      "jartee-foot-lateral",
+      "jartee-foot-lateral-standing"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-foot-lateral-oblique.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-foot-lateral-oblique.webp"
+    }
+  },
+  {
+    "id": "jartee-foot-lateral",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.3.5",
+    "page": 37,
+    "region": "foot",
+    "name": "Foot Lateral (Mediolateral & Lateromedial)",
+    "positioningTh": "โดยทั่วไปถ้าแพทย์สั่ง Foot Lateral ให้ถ่ายท่า Mediolateral (นอนตะแคง วางด้านนอกของเท้าชิดฟิล์มจนทำมุมตั้งฉาก) ส่วน Lateromedial นอนตะแคงให้ด้านในชิดฟิล์ม เหยียดนิ้วเท้าทุกนิ้วตรง แนวแกนกลางฝ่าเท้าขนานแนวยาวฟิล์ม · เห็นกระดูกข้อเท้า ฝ่าเท้า และนิ้วเท้าซ้อนกัน ใช้ดู fracture, dislocation, soft tissue effusion, osteomyelitis และ foreign bodies",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Base of 3rd metatarsal bone ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 46,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-foot-medial-oblique",
+      "jartee-foot-lateral-oblique",
+      "jartee-foot-lateral-standing"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-foot-lateral.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-foot-lateral.webp"
+    }
+  },
+  {
+    "id": "jartee-foot-lateral-standing",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.3.6",
+    "page": 38,
+    "referencePages": [
+      38,
+      39
+    ],
+    "region": "foot",
+    "name": "Foot Lateral Standing (Weight Bearing)",
+    "positioningTh": "เป็นการยืนลงน้ำหนักที่เท้า มักถ่ายในผู้ป่วย Flat Foot เพื่อดู Longitudinal arch of foot · ถ่ายแบบ Lateromedial projection ให้ผู้ป่วยขึ้นยืนเอาเท้าข้างที่เจ็บลงบนแท่นที่ยึดฟิล์มแนวตั้ง เท้าด้านในชิดฟิล์มเอกซเรย์ ส่วนของนิ้วเท้าทุกนิ้วเหยียดตรงและแยกออกจากกันเล็กน้อย ให้แนวแกนกลางของฝ่าเท้าขนานกับแนวยาวของฟิล์ม",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Base of 3rd metatarsal bone ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 46,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "ภาพที่ได้เห็นกระดูกนิ้วเท้า ฝ่าเท้า และข้อเท้าซ้อนทับกัน รวมถึงส่วนปลายของกระดูก Tibia และ Fibula ด้วย",
+    "confusableWith": [
+      "jartee-foot-medial-oblique",
+      "jartee-foot-lateral-oblique",
+      "jartee-foot-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-foot-lateral-standing.webp",
+      "kind": "composite",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-1-jartee-foot-lateral-standing.webp",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-foot-lateral-standing.webp"
+    }
+  },
+  {
+    "id": "jartee-calcaneus-plantodorsal",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.4.1",
+    "page": 40,
+    "referencePages": [
+      40,
+      41,
+      42
+    ],
+    "region": "calcaneus",
+    "name": "Calcaneus Axial (Plantodorsal)",
+    "positioningTh": "โดยทั่วไปถ้าแพทย์สั่ง Calcaneus Axial ให้ถ่ายท่า Plantodorsal · ให้ผู้ป่วยนอนหงายหรือนั่งบนเตียง เหยียดขาข้างที่เจ็บตรง วางเท้าบนฟิล์มเอกซเรย์ กระดกข้อเท้าขึ้น อาจใช้เชือกหรือผ้าคล้องฝ่าเท้าแล้วดึง เพื่อไม่ให้กระดูกฝ่าเท้าบังกระดูกส้นเท้า ให้แนวแกนกลางของฝ่าเท้าขนานกับแนวยาวของฟิล์ม",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ Base of 3rd metatarsal bone โดยเอียงหลอดเอกซเรย์ทำมุม 40° ไปทางศีรษะ",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "40",
+        "toward": "head"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 5,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-calcaneus-dorsoplantar",
+      "jartee-calcaneus-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-calcaneus-plantodorsal.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-calcaneus-plantodorsal.webp"
+    }
+  },
+  {
+    "id": "jartee-calcaneus-dorsoplantar",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.4.1",
+    "page": 41,
+    "referencePages": [
+      40,
+      41,
+      42
+    ],
+    "region": "calcaneus",
+    "name": "Calcaneus Axial (Dorsoplantar)",
+    "positioningTh": "ให้ผู้ป่วยนอนคว่ำบนเตียง เหยียดขาข้างที่เจ็บตรง วางเท้าบนถุงทรายหนุนข้อเท้าด้านหน้า นำแผ่นรับภาพวางตั้งฉากจากเตียงและสัมผัสผิวฝ่าเท้า",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ผิวด้านหลังของข้อเท้า (dorsal surface of the ankle joint) โดยเอียงหลอดเอกซเรย์ทำมุม 40° ไปทางส้นเท้า",
+      "landmarks": [
+        "posterior-ankle"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "40",
+        "toward": "heel"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 5,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "หมายเหตุ: ข้อความในสไลด์หน้า 40 ระบุเอียงหลอด 40° ไปทางส้นเท้า ส่วนภาพวาดประกอบหน้า 41 พิมพ์ตัวเลข 45°",
+    "confusableWith": [
+      "jartee-calcaneus-plantodorsal",
+      "jartee-calcaneus-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-calcaneus-dorsoplantar.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-1-jartee-calcaneus-dorsoplantar.webp",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-calcaneus-dorsoplantar.webp"
+    }
+  },
+  {
+    "id": "jartee-calcaneus-lateral",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.4.2",
+    "page": 43,
+    "region": "calcaneus",
+    "name": "Calcaneus Lateral",
+    "positioningTh": "ถ่ายแบบ Mediolateral projection ให้ผู้ป่วยนอนหรือนั่งบนเตียง ตะแคงเท้าข้างที่เจ็บลง ให้ด้านนอกชิดฟิล์มเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ ต่ำจากตาตุ่มด้านใน 1 นิ้ว (1 inch inferior to medial malleolus) ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "one-inch-inferior-medial-malleolus"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-calcaneus-plantodorsal",
+      "jartee-calcaneus-dorsoplantar"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-calcaneus-lateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-calcaneus-lateral.webp"
+    }
+  },
+  {
+    "id": "jartee-ankle-ap",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.5.1",
+    "page": 44,
+    "region": "ankle",
+    "name": "Ankle AP",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่งบนเตียง เหยียดขาข้างที่เจ็บตรง วางส้นเท้าด้านหลังบนฟิล์มเอกซเรย์ วางข้อเท้าให้ตรงและอยู่กึ่งกลางฟิล์ม งอข้อเท้าลงเล็กน้อย ให้แนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางระหว่าง medial malleolus และ lateral malleolus ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "midway-malleoli"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-ankle-ap-standing",
+      "jartee-ankle-mortise",
+      "jartee-ankle-medial-oblique",
+      "jartee-ankle-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-ankle-ap.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-ankle-ap.webp"
+    }
+  },
+  {
+    "id": "jartee-ankle-ap-standing",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.5.2",
+    "page": 45,
+    "region": "ankle",
+    "name": "Ankle AP Standing",
+    "positioningTh": "ให้ผู้ป่วยยืนบนแท่นที่ยึดฟิล์มแนวตั้ง หันหน้าเข้าหาหลอดเอกซเรย์ จัดด้านหลังของข้อเท้าข้างที่เจ็บให้ตรง แนบชิดและอยู่กึ่งกลางฟิล์ม ให้แนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ถ่ายข้างเดียว ลงที่จุดกึ่งกลางระหว่าง medial malleolus และ lateral malleolus (กึ่งกลางข้อเท้า) ตั้งฉาก · ถ่าย 2 ข้าง ลงที่จุดกึ่งกลางระหว่าง medial malleolus ทั้ง 2 ข้าง ตั้งฉาก",
+      "landmarks": [
+        "midway-malleoli"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "หมายเหตุ CR ตามสไลด์หน้า 45: ถ้าถ่าย 1 ข้างเล็งกึ่งกลางข้อเท้า แต่ถ้าถ่าย 2 ข้างพร้อมกันเล็งกึ่งกลางระหว่าง medial malleolus ทั้งสองข้าง",
+    "confusableWith": [
+      "jartee-ankle-ap",
+      "jartee-ankle-mortise",
+      "jartee-ankle-medial-oblique",
+      "jartee-ankle-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-ankle-ap-standing.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-ankle-ap-standing.webp"
+    }
+  },
+  {
+    "id": "jartee-ankle-lateral-mediolateral",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.5.3",
+    "page": 46,
+    "referencePages": [
+      46,
+      47
+    ],
+    "region": "ankle",
+    "name": "Ankle Lateral (Mediolateral)",
+    "positioningTh": "โดยทั่วไปถ้าแพทย์สั่ง Ankle Lateral ให้ถ่ายท่า Mediolateral · ให้ผู้ป่วยนอนหงายหรือนั่งบนเตียง เหยียดขา ตะแคงเท้าข้างที่เจ็บลง โดยให้ตาตุ่มด้านนอกชิดแผ่นรับภาพ ให้แนวแกนกลางของเท้าขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ ตาตุ่มด้านใน (medial malleolus) ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "medial-malleolus"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-ankle-lateral-lateromedial",
+      "jartee-ankle-lateral-cross-table"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-ankle-lateral-mediolateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-ankle-lateral-mediolateral.webp"
+    }
+  },
+  {
+    "id": "jartee-ankle-lateral-lateromedial",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.5.3",
+    "page": 47,
+    "referencePages": [
+      46,
+      47
+    ],
+    "region": "ankle",
+    "name": "Ankle Lateral (Lateromedial)",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่งบนเตียง เหยียดขา ตะแคงเท้าข้างที่เจ็บลง โดยให้ตาตุ่มด้านในชิดแผ่นรับภาพ ให้แนวแกนกลางของเท้าขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ เหนือตาตุ่มด้านนอก 0.5 นิ้ว (0.5-inch superior to the lateral malleolus) ตั้งฉากกับแผ่นรับแสง",
+      "landmarks": [
+        "half-inch-above-lateral-malleolus"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-ankle-lateral-mediolateral",
+      "jartee-ankle-lateral-cross-table"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-ankle-lateral-lateromedial.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-ankle-lateral-lateromedial.webp"
+    }
+  },
+  {
+    "id": "jartee-ankle-lateral-cross-table",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.5.4",
+    "page": 48,
+    "region": "ankle",
+    "name": "Ankle Lateral Cross-Table",
+    "positioningTh": "ใช้ในกรณีผู้ป่วย trauma ไม่สามารถช่วยตัวเองได้ หรือถูกดามขาด้วยไม้ · ถ่ายแบบ Lateromedial projection ผู้ป่วยนอนหงายบนเตียงเอาเท้าข้างที่เจ็บลงบนโฟมหรือวัสดุโปร่งรังสี แผ่นรับภาพวางตั้งฉากเตียงชิดข้อเท้าด้านใน ให้แนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ เหนือ lateral malleolus 0.5 นิ้ว ทะลุผ่าน medial malleolus ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "half-inch-above-lateral-malleolus"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-ankle-lateral-mediolateral",
+      "jartee-ankle-lateral-lateromedial"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-ankle-lateral-cross-table.webp",
+      "kind": "diagram",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-ankle-lateral-cross-table.webp"
+    }
+  },
+  {
+    "id": "jartee-ankle-mortise",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.5.5",
+    "page": 49,
+    "referencePages": [
+      49,
+      50
+    ],
+    "region": "ankle",
+    "name": "Ankle Mortise (15–20° Medial Rotation)",
+    "positioningTh": "ใช้สำหรับเปิดดู Ankle joint ทั้งหมดโดยไม่มีกระดูกอื่นบัง · ให้ผู้ป่วยนอนหรือนั่งบนเตียง เหยียดขาข้างที่เจ็บตรง วางส้นเท้าด้านหลังบนฟิล์มเอกซเรย์ วางข้อเท้าให้ตรงและอยู่กึ่งกลางฟิล์ม งอข้อเท้าลงเล็กน้อย หมุนขาเข้าด้านในลำตัว 15–20° จนกระทั่งเส้นที่ลากระหว่าง medial และ lateral malleolus (intermalleolar plane) ขนานกับฟิล์ม",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางระหว่าง medial malleolus และ lateral malleolus ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "midway-malleoli"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-ankle-ap",
+      "jartee-ankle-ap-standing",
+      "jartee-ankle-medial-oblique",
+      "jartee-ankle-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-ankle-mortise.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-1-jartee-ankle-mortise.webp",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-ankle-mortise.webp"
+    }
+  },
+  {
+    "id": "jartee-ankle-medial-oblique",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.5.6",
+    "page": 51,
+    "referencePages": [
+      51,
+      52
+    ],
+    "region": "ankle",
+    "name": "Ankle Medial Oblique (45°)",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่งบนเตียง เหยียดขาข้างที่เจ็บตรง วางส้นเท้าด้านหลังบนฟิล์มเอกซเรย์ วางข้อเท้าให้ตรงและอยู่กึ่งกลางฟิล์ม งอข้อเท้าลงเล็กน้อย ให้แนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม แล้วหมุนข้อเท้าและปลายขาเข้าด้านในลำตัว 45°",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางระหว่าง medial malleolus และ lateral malleolus (midway between the malleoli) ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "midway-malleoli"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-ankle-ap",
+      "jartee-ankle-ap-standing",
+      "jartee-ankle-mortise",
+      "jartee-ankle-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-ankle-medial-oblique.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-1-jartee-ankle-medial-oblique.webp",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-ankle-medial-oblique.webp"
+    }
+  },
+  {
+    "id": "jartee-ankle-lateral-oblique",
+    "chapter": "jartee-lower-1.1",
+    "section": "2.2.5.6",
+    "page": 51,
+    "referencePages": [
+      51,
+      52
+    ],
+    "region": "ankle",
+    "name": "Ankle Lateral Oblique (45°)",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่งบนเตียง เหยียดขาข้างที่เจ็บตรง วางส้นเท้าด้านหลังบนฟิล์มเอกซเรย์ วางข้อเท้าให้ตรงและอยู่กึ่งกลางฟิล์ม งอข้อเท้าลงเล็กน้อย ให้แนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม แล้วหมุนข้อเท้าและปลายขาเข้าด้านนอกลำตัว 45°",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางระหว่าง medial malleolus และ lateral malleolus (midway between the malleoli) ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "midway-malleoli"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 50,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-ankle-ap",
+      "jartee-ankle-ap-standing",
+      "jartee-ankle-mortise",
+      "jartee-ankle-medial-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-1-jartee-ankle-lateral-oblique.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-1-jartee-ankle-lateral-oblique.webp",
+      "xray": "/img/xray/jartee-lower-1-1-jartee-ankle-lateral-oblique.webp"
+    }
+  },
+  {
+    "id": "jartee-leg-ap",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.6.1",
+    "page": 53,
+    "region": "lower-leg",
+    "name": "Leg AP",
+    "positioningTh": "ให้ผู้ป่วยนอนหงายหรือนั่งบนเตียง เหยียดขาข้างที่เจ็บตรง วางลงบนฟิล์มเอกซเรย์และอยู่กึ่งกลางฟิล์ม ให้คลุมโดยที่ส่วนบนของขอบฟิล์มคลุมข้อเข่าและส่วนล่างคลุมข้อเท้าของขาข้างที่ต้องการตรวจ จัดให้แนวแกนกลางของขาและ Femoral condyle ขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางขา ตั้งฉากกับแผ่นรับแสงเอกซเรย์ (Perpendicular to the center of the leg)",
+      "landmarks": [
+        "mid-lower-leg"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 55,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-leg-lateral",
+      "jartee-leg-lateral-cross-table",
+      "jartee-leg-ap-medial-oblique",
+      "jartee-leg-ap-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-leg-ap.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-leg-ap.webp"
+    }
+  },
+  {
+    "id": "jartee-leg-lateral",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.6.2",
+    "page": 54,
+    "region": "lower-leg",
+    "name": "Leg Lateral",
+    "positioningTh": "ถ่ายแบบ Mediolateral projection ให้ผู้ป่วยนอนหงายหรือนั่งบนเตียง เหยียดขา ตะแคงส่วนนอกของขาข้างที่เจ็บลงบนฟิล์มเอกซเรย์และอยู่กึ่งกลางฟิล์ม ให้ส่วนบนของขอบฟิล์มคลุมข้อเข่าและส่วนล่างคลุมข้อเท้า จัดให้แนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางขา ตั้งฉากกับแผ่นรับแสงเอกซเรย์ (Perpendicular to the midpoint of the leg)",
+      "landmarks": [
+        "mid-lower-leg"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 55,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-leg-ap",
+      "jartee-leg-lateral-cross-table",
+      "jartee-leg-ap-medial-oblique",
+      "jartee-leg-ap-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-leg-lateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-leg-lateral.webp"
+    }
+  },
+  {
+    "id": "jartee-leg-lateral-cross-table",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.6.3",
+    "page": 55,
+    "region": "lower-leg",
+    "name": "Leg Lateral Cross-Table",
+    "positioningTh": "ถ่ายแบบ Lateromedial projection ผู้ป่วยนอนหงายบนเตียงเอาขาข้างที่เจ็บลงบนโฟมหรือวัสดุโปร่งรังสี แผ่นรับภาพวางตั้งฉากเตียงชิดขาด้านใน ให้แนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางขา ตั้งฉากกับแผ่นรับแสงเอกซเรย์ (CR perpendicular to IR, directed to midpoint of lower leg)",
+      "landmarks": [
+        "mid-lower-leg"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 55,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-leg-ap",
+      "jartee-leg-lateral",
+      "jartee-leg-ap-medial-oblique",
+      "jartee-leg-ap-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-leg-lateral-cross-table.webp",
+      "kind": "diagram",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-leg-lateral-cross-table.webp"
+    }
+  },
+  {
+    "id": "jartee-leg-ap-medial-oblique",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.6.4",
+    "page": 56,
+    "region": "lower-leg",
+    "name": "Leg AP Medial Oblique (45°)",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่งบนเตียง เหยียดขาข้างที่เจ็บตรง วางลงบนฟิล์มเอกซเรย์และอยู่กึ่งกลางฟิล์ม ให้คลุมทั้งข้อเข่าและข้อเท้า จัดแนวแกนกลางขาขนานแนวยาวฟิล์ม แล้วหมุนปลายขาเข้าด้านในลำตัว 45°",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางขา ตั้งฉากกับแผ่นรับแสงเอกซเรย์ (Perpendicular to the midpoint of the IR)",
+      "landmarks": [
+        "mid-lower-leg"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 55,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-leg-ap",
+      "jartee-leg-lateral",
+      "jartee-leg-lateral-cross-table",
+      "jartee-leg-ap-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-leg-ap-medial-oblique.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-leg-ap-medial-oblique.webp"
+    }
+  },
+  {
+    "id": "jartee-leg-ap-lateral-oblique",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.6.4",
+    "page": 56,
+    "region": "lower-leg",
+    "name": "Leg AP Lateral Oblique (45°)",
+    "positioningTh": "ให้ผู้ป่วยนอนหรือนั่งบนเตียง เหยียดขาข้างที่เจ็บตรง วางลงบนฟิล์มเอกซเรย์และอยู่กึ่งกลางฟิล์ม ให้คลุมทั้งข้อเข่าและข้อเท้า จัดแนวแกนกลางขาขนานแนวยาวฟิล์ม แล้วหมุนปลายขาเข้าด้านนอกลำตัว 45°",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางขา ตั้งฉากกับแผ่นรับแสงเอกซเรย์ (Perpendicular to the midpoint of the IR)",
+      "landmarks": [
+        "mid-lower-leg"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 55,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-leg-ap",
+      "jartee-leg-lateral",
+      "jartee-leg-lateral-cross-table",
+      "jartee-leg-ap-medial-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-leg-ap-lateral-oblique.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-leg-ap-lateral-oblique.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-ap",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.1",
+    "page": 57,
+    "referencePages": [
+      57,
+      58
+    ],
+    "region": "knee",
+    "name": "Knee AP",
+    "positioningTh": "ให้ผู้ป่วยนอนหงายบนเตียง ข้อเข่าข้างที่เจ็บวางลงบนกึ่งกลางฟิล์ม เหยียดข้อเข่าตรง หมุนขาเข้าข้างในเล็กน้อย ให้ Lateral epicondyle และ Medial epicondyle ของ Femur ขนานกับฟิล์ม จัดแนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ ใต้ Apex of patella 0.5 นิ้ว ตั้งฉากกับแผ่นรับแสงเอกซเรย์ (ปรับมุมตามความหนาสะโพก/ระยะ ASIS ถึงเตียงของ Kathy Martensen ได้: <19 cm เอียง 3–5° caudad, 19–24 cm ตั้งฉาก 0°, >24 cm เอียง 3–5° cephalad)",
+      "landmarks": [
+        "half-inch-below-patella-apex"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      },
+      "angleOptions": [
+        {
+          "deg": "3–5",
+          "toward": "feet"
+        },
+        {
+          "deg": "3–5",
+          "toward": "head"
+        }
+      ]
+    },
+    "exposure": {
+      "kVp": 60,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "หน้า 58 อ้างอิงหลัก Kathy Martensen ปรับมุมลำรังสีตามระยะจาก ASIS ถึงเตียงเอกซเรย์: <19 cm = 3–5° caudad (ผอม) · 19–24 cm = 0° (ปานกลาง) · >24 cm = 3–5° cephalad (อ้วน)",
+    "confusableWith": [
+      "jartee-knee-ap-standing",
+      "jartee-knee-medial-oblique",
+      "jartee-knee-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-ap.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-2-jartee-knee-ap.webp",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-ap.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-ap-standing",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.2",
+    "page": 59,
+    "region": "knee",
+    "name": "Knee AP Standing",
+    "positioningTh": "ให้ผู้ป่วยยืนหันหน้าเข้าหาหลอดเอกซเรย์ ด้านหลังของข้อเข่าข้างที่เจ็บวางชิดกึ่งกลางฟิล์ม เหยียดข้อเข่าตรง หมุนขาเข้าข้างในเล็กน้อย ให้ Lateral epicondyle และ Medial epicondyle ของ Femur ขนานกับฟิล์ม จัดแนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ ใต้ Apex of patella 0.5 นิ้ว ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "half-inch-below-patella-apex"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 60,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": null,
+      "gridNoteTh": "ใช้ / ไม่ใช้ Grid"
+    },
+    "confusableWith": [
+      "jartee-knee-ap",
+      "jartee-knee-medial-oblique",
+      "jartee-knee-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-ap-standing.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-ap-standing.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-lateral",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.3",
+    "page": 60,
+    "region": "knee",
+    "name": "Knee Lateral",
+    "positioningTh": "ถ่ายแบบ Mediolateral projection ให้ผู้ป่วยนอนตะแคง หมุนข้อเข่าข้างที่ต้องการตรวจไปด้านข้างให้ข้อเข่าอยู่ในท่า True lateral งอข้อเข่าประมาณ 20–30° วางขาข้างที่ไม่ต้องการไว้ด้านหลังหรือหน้าของเข่าข้างที่ต้องการตรวจ ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ ใต้ medial epicondyle 1 นิ้ว ตั้งฉากกับแผ่นรับแสงเอกซเรย์ (ข้อความสไลด์ระบุตั้งฉาก 0° ขณะที่ภาพประกอบแสดงมุม 5°)",
+      "landmarks": [
+        "one-inch-below-medial-epicondyle"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      },
+      "angleOptions": [
+        {
+          "deg": "5",
+          "toward": "head"
+        }
+      ]
+    },
+    "exposure": {
+      "kVp": 60,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "หมายเหตุ: ข้อความสไลด์หน้า 60 ระบุตั้งฉาก (0°) ส่วนมุมบนขวาของภาพประกอบแสดง 5°",
+    "confusableWith": [
+      "jartee-knee-lateral-standing",
+      "jartee-knee-lateral-cross-table"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-lateral.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-lateral.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-lateral-standing",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.4",
+    "page": 61,
+    "referencePages": [
+      61,
+      62
+    ],
+    "region": "knee",
+    "name": "Knee Lateral Standing",
+    "positioningTh": "ถ่ายแบบ Mediolateral projection ให้ผู้ป่วยยืนตะแคง หมุนข้อเข่าข้างที่ต้องการตรวจไปด้านข้างให้ข้อเข่าอยู่ในท่า True lateral เหยียดเข่าตรง ยกขาข้างที่ไม่ต้องการไว้ด้านหน้าของเข่าข้างที่ต้องการตรวจ แล้ววางบนอุปกรณ์รับรอง (เช่น เก้าอี้ บันไดขึ้นเตียง) ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ ใต้ medial epicondyle 1 นิ้ว ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "one-inch-below-medial-epicondyle"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 60,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-knee-lateral",
+      "jartee-knee-lateral-cross-table"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-lateral-standing.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-lateral-standing.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-lateral-cross-table",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.5",
+    "page": 63,
+    "region": "knee",
+    "name": "Knee Lateral Cross-Table",
+    "positioningTh": "ถ่ายแบบ Lateromedial projection ผู้ป่วยนอนหงายบนเตียงเอาเข่าข้างที่เจ็บลงบนโฟมหรือวัสดุโปร่งรังสี แผ่นรับภาพวางตั้งฉากเตียงชิดขาด้านใน ให้แนวแกนกลางของขาขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ ใต้ Lateral epicondyle 1 นิ้ว ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "one-inch-below-lateral-epicondyle"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 60,
+      "mAs": 5,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-knee-lateral",
+      "jartee-knee-lateral-standing"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-lateral-cross-table.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-lateral-cross-table.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-medial-oblique",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.6",
+    "page": 64,
+    "region": "knee",
+    "name": "Knee AP Medial Oblique (45°)",
+    "positioningTh": "ให้ผู้ป่วยนอนหงายบนเตียง เหยียดขาข้างที่เจ็บตรง วางเข่าลงบนฟิล์มเอกซเรย์ หมุนข้อเข่าเข้าด้านในลำตัว 45° และยกสะโพกข้างที่ถ่ายขึ้นเล็กน้อย (ท่านี้เห็น Proximal tibiofibular joint ได้ชัดเจน) แนวแกนกลางขาขนานแนวยาวฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ ใต้ Apex of patella 0.5 นิ้ว ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "half-inch-below-patella-apex"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 62,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "หมายเหตุ: ข้อความสไลด์ระบุตั้งฉาก (0°) ขณะที่ภาพประกอบจากตำรามีสัญลักษณ์มุม 5° อยู่ที่ขอบบนภาพ",
+    "confusableWith": [
+      "jartee-knee-ap",
+      "jartee-knee-ap-standing",
+      "jartee-knee-lateral-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-medial-oblique.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-medial-oblique.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-lateral-oblique",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.6",
+    "page": 65,
+    "referencePages": [
+      64,
+      65
+    ],
+    "region": "knee",
+    "name": "Knee AP Lateral Oblique (45°)",
+    "positioningTh": "ให้ผู้ป่วยนอนหงายบนเตียง เหยียดขาข้างที่เจ็บตรง วางเข่าลงบนฟิล์มเอกซเรย์ หมุนข้อเข่าออกด้านนอกลำตัว 45° และยกสะโพกด้านตรงข้ามขึ้นเล็กน้อย แนวแกนกลางขาขนานแนวยาวฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ ใต้ Apex of patella 0.5 นิ้ว ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "half-inch-below-patella-apex"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 62,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-knee-ap",
+      "jartee-knee-ap-standing",
+      "jartee-knee-medial-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-lateral-oblique.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-lateral-oblique.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-skyline-settegast",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.7",
+    "page": 66,
+    "referencePages": [
+      66,
+      67
+    ],
+    "region": "knee",
+    "name": "Knee Skyline (Settegast Seated Method)",
+    "positioningTh": "ถ่ายแบบ Inferosuperior projection ให้ผู้ป่วยนั่งชันเข่าข้างที่เจ็บขึ้น จากนั้นงอเข่าให้ได้มากที่สุด วางฟิล์มเอกซเรย์ลงบนปลายหน้าของต้นขาโดยให้เข่าอยู่กลางฟิล์ม ไม่ขยับเข่าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ patellofemoral joint (ข้อต่อระหว่าง Patella กับ Medial & Lateral condyle ของ Femur) โดยเอียงหลอดเอกซเรย์ทำมุม 15–20° ไปทางศีรษะ",
+      "landmarks": [
+        "patellofemoral-joint"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "15–20",
+        "toward": "head"
+      }
+    },
+    "exposure": {
+      "kVp": 62,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-knee-skyline-hughston",
+      "jartee-knee-skyline-merchant"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-skyline-settegast.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-skyline-settegast.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-skyline-hughston",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.7",
+    "page": 67,
+    "referencePages": [
+      66,
+      67
+    ],
+    "region": "knee",
+    "name": "Knee Skyline (Hughston Method)",
+    "positioningTh": "ถ่ายแบบ Inferosuperior projection ให้ผู้ป่วยนอนคว่ำ วางเข่าข้างที่เจ็บให้เข่าอยู่กลางฟิล์ม งอเข่าที่จะตรวจขึ้นทำมุม 50–60° กับฟิล์มเอกซเรย์ ไม่ขยับเข่าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ patellofemoral joint เอียงหลอดเอกซเรย์ทำมุม 45° ไปทางศีรษะ",
+      "landmarks": [
+        "patellofemoral-joint"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "45",
+        "toward": "head"
+      }
+    },
+    "exposure": {
+      "kVp": 62,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-knee-skyline-settegast",
+      "jartee-knee-skyline-merchant"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-skyline-hughston.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-skyline-hughston.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-skyline-merchant",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.7",
+    "page": 68,
+    "region": "knee",
+    "name": "Knee Skyline (Sunrise / Merchant's Method)",
+    "positioningTh": "ภาพประกอบในสไลด์หน้า 68 แสดงการจัดท่า Sunrise / Merchant's method (ผู้ป่วยนอนหงาย งอเข่า 45° วางฟิล์มเฉียงหน้าแข้ง ลำรังสีทำมุม 30° ลงด้านล่าง · สไลด์หน้า 68 ไม่มีข้อความบรรยายไทย จุด CR หรือ Exposure แยก)",
+    "cr": null,
+    "exposure": null,
+    "tipTh": "สไลด์หน้า 68 แสดงเฉพาะภาพวาดและภาพถ่ายการจัดท่า Sunrise / Merchant's method ไม่มีข้อความ CR หรือ Exposure แยก",
+    "confusableWith": [
+      "jartee-knee-skyline-settegast",
+      "jartee-knee-skyline-hughston"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-skyline-merchant.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-2-jartee-knee-skyline-merchant.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-intercondylar-beclere",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.8",
+    "page": 69,
+    "referencePages": [
+      69,
+      70
+    ],
+    "region": "knee",
+    "name": "Knee Intercondylar Fossa AP Axial (Beclere)",
+    "positioningTh": "AP axial projection (Beclere method): ให้ผู้ป่วยนอนหงายหรือนั่ง ชันเข่าข้างที่เจ็บขึ้น งอเข่า 60° วางฟิล์มใต้เข่าโดยให้เข่าอยู่กลางฟิล์ม ไม่ขยับเข่าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงต่ำกว่า Apex of patella 0.5 นิ้ว โดยเอียงหลอดเอกซเรย์ทำมุม 40–45° ไปทางศีรษะ",
+      "landmarks": [
+        "half-inch-below-patella-apex"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "40–45",
+        "toward": "head"
+      }
+    },
+    "exposure": {
+      "kVp": 62,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-knee-intercondylar-camp-coventry",
+      "jartee-knee-intercondylar-holmblad"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-intercondylar-beclere.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-2-jartee-knee-intercondylar-beclere.webp",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-intercondylar-beclere.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-intercondylar-camp-coventry",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.8",
+    "page": 69,
+    "referencePages": [
+      69,
+      70
+    ],
+    "region": "knee",
+    "name": "Knee Intercondylar Fossa PA Axial (Camp Coventry)",
+    "positioningTh": "PA axial projection (Camp Coventry method): ให้ผู้ป่วยนอนคว่ำ วางฟิล์มใต้เข่าโดยให้เข่าอยู่กลางฟิล์ม จากนั้นงอเข่าข้างที่เจ็บขึ้นทำมุม 40–50° กับฟิล์มเอกซเรย์ อาจวางอุปกรณ์รองรับรองเท้าไว้ เช่น โฟม หรือหมอนรอง ไม่ขยับเข่าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงรอยพับข้อเข่า โดยเอียงหลอดเอกซเรย์ทำมุม 40° ไปทางเท้า",
+      "landmarks": [
+        "popliteal-crease"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "40",
+        "toward": "feet"
+      }
+    },
+    "exposure": {
+      "kVp": 62,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-knee-intercondylar-beclere",
+      "jartee-knee-intercondylar-holmblad"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-intercondylar-camp-coventry.webp",
+      "kind": "photo",
+      "referenceDiagram": "/img/diagram/jartee-lower-1-2-jartee-knee-intercondylar-camp-coventry.webp",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-intercondylar-camp-coventry.webp"
+    }
+  },
+  {
+    "id": "jartee-knee-intercondylar-holmblad",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.7.8",
+    "page": 70,
+    "referencePages": [
+      69,
+      70
+    ],
+    "region": "knee",
+    "name": "Knee Intercondylar Fossa PA Axial (Holmblad)",
+    "positioningTh": "PA axial projection (Holmblad Method): ให้ผู้ป่วยนั่งคุกเข่าวางฟิล์มใต้เข่า โดยให้เข่าอยู่กลางฟิล์ม จากนั้นงอเข่าข้างที่เจ็บขึ้นทำมุม 40–50° กับฟิล์มเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงรอยพับข้อเข่า ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "popliteal-crease"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 62,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-knee-intercondylar-beclere",
+      "jartee-knee-intercondylar-camp-coventry"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-knee-intercondylar-holmblad.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-knee-intercondylar-holmblad.webp"
+    }
+  },
+  {
+    "id": "jartee-patella-pa",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.8.1",
+    "page": 71,
+    "region": "patella",
+    "name": "Patella PA",
+    "positioningTh": "ให้ผู้ป่วยนอนคว่ำ เหยียดขาข้างที่เจ็บ วางฟิล์มใต้เข่าโดยให้เข่าอยู่กลางฟิล์ม หมุนขาออกนอกลำตัว 5–10° ไม่ขยับเข่าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงรอยพับข้อเข่า ตั้งฉากกับแผ่นรับแสงเอกซเรย์ (Perpendicular to the midpopliteal area exiting the patella)",
+      "landmarks": [
+        "popliteal-crease"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 60,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-patella-lateral",
+      "jartee-patella-skyline-settegast",
+      "jartee-patella-skyline-hughston"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-patella-pa.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-patella-pa.webp"
+    }
+  },
+  {
+    "id": "jartee-patella-lateral",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.8.2",
+    "page": 72,
+    "region": "patella",
+    "name": "Patella Lateral",
+    "positioningTh": "เหมือน Knee Lateral คือถ่ายแบบ Mediolateral projection ให้ผู้ป่วยนอนตะแคง หมุนข้อเข่าข้างที่ต้องการตรวจไปด้านข้างให้ข้อเข่าอยู่ในท่า True lateral งอข้อเข่าประมาณ 5–10° วางขาข้างที่ไม่ต้องการไว้ด้านหน้าของเข่าข้างที่ต้องการตรวจ ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ patellofemoral joint ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "patellofemoral-joint"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 60,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-patella-pa",
+      "jartee-patella-skyline-settegast",
+      "jartee-patella-skyline-hughston"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-patella-lateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-patella-lateral.webp"
+    }
+  },
+  {
+    "id": "jartee-patella-skyline-settegast",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.8.3",
+    "page": 73,
+    "referencePages": [
+      73,
+      74
+    ],
+    "region": "patella",
+    "name": "Patella Skyline / Sunrise (Settegast Seated)",
+    "positioningTh": "Patella skyline view หรือ sunrise view ถ่ายแบบ Tangential / Inferosuperior projection · Settegast seated method: ให้ผู้ป่วยนั่งชันเข่าข้างที่เจ็บขึ้น จากนั้นงอเข่าให้ได้มากที่สุด วางฟิล์มเอกซเรย์ลงบนปลายหน้าของต้นขาโดยให้เข่าอยู่กลางฟิล์ม ไม่ขยับเข่าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ patellofemoral joint (ข้อต่อระหว่าง Patella กับ Medial & Lateral condyle ของ Femur) โดยเอียงหลอดเอกซเรย์ขึ้นทำมุม 15–20° ไปทางศีรษะ",
+      "landmarks": [
+        "patellofemoral-joint"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "15–20",
+        "toward": "head"
+      }
+    },
+    "exposure": {
+      "kVp": 62,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "สไลด์หน้า 73–74 แสดงตัวอย่างการจัดท่าและภาพรังสี Both Patella skyline ร่วมด้วย",
+    "confusableWith": [
+      "jartee-patella-pa",
+      "jartee-patella-lateral",
+      "jartee-patella-skyline-hughston"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-patella-skyline-settegast.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-patella-skyline-settegast.webp"
+    }
+  },
+  {
+    "id": "jartee-patella-skyline-hughston",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.8.3",
+    "page": 74,
+    "referencePages": [
+      73,
+      74
+    ],
+    "region": "patella",
+    "name": "Patella Skyline / Sunrise (Hughston Method)",
+    "positioningTh": "Hughston method ถ่ายแบบ Tangential / Inferosuperior projection: ให้ผู้ป่วยนอนคว่ำ วางเข่าข้างที่เจ็บให้เข่าอยู่กลางฟิล์ม งอเข่าที่จะตรวจขึ้นทำมุม 50–60° กับฟิล์มเอกซเรย์ ไม่ขยับเข่าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ patellofemoral joint เอียงหลอดเอกซเรย์ลงทำมุม 45° ไปทางศีรษะ",
+      "landmarks": [
+        "patellofemoral-joint"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "45",
+        "toward": "head"
+      }
+    },
+    "exposure": {
+      "kVp": 62,
+      "mAs": 3,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-patella-pa",
+      "jartee-patella-lateral",
+      "jartee-patella-skyline-settegast"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-patella-skyline-hughston.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-patella-skyline-hughston.webp"
+    }
+  },
+  {
+    "id": "jartee-femur-ap",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.9.1",
+    "page": 75,
+    "region": "femur",
+    "name": "Femur AP (Thigh AP)",
+    "positioningTh": "Femur AP หรือ Thigh AP: ให้ผู้ป่วยนอนหงายบนเตียง เหยียดต้นขาข้างที่เจ็บหมุนขาเข้าด้านใน 15° วางลงบนฟิล์มเอกซเรย์และอยู่กึ่งกลางฟิล์ม ให้ Lateral epicondyle และ Medial epicondyle ของ Femur ขนานกับฟิล์ม ส่วนบนของขอบฟิล์มคลุมข้อสะโพกและส่วนล่างคลุมข้อเข่า แนวแกนกลางต้นขาขนานแนวยาวฟิล์ม ไม่ขยับต้นขาขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางขา ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "mid-femur"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 70,
+      "mAs": 5,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-femur-lateral",
+      "jartee-femur-lateral-cross-table"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-femur-ap.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-femur-ap.webp"
+    }
+  },
+  {
+    "id": "jartee-femur-lateral",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.9.2",
+    "page": 76,
+    "referencePages": [
+      76,
+      77
+    ],
+    "region": "femur",
+    "name": "Femur Lateral (Thigh Lateral)",
+    "positioningTh": "Femur Lateral หรือ Thigh Lateral ถ่ายแบบ Mediolateral projection: ให้ผู้ป่วยนอนหงายบนเตียง เหยียดขา ตะแคงส่วนนอกของต้นขาข้างที่เจ็บลงบนฟิล์มเอกซเรย์ จากนั้นงอเข่า 45° จัดฟิล์มส่วนบนให้คลุมข้อสะโพกและส่วนล่างคลุมข้อเข่า (ดู proximal femur จัดขาอีกข้างไว้ด้านหลัง; ดู distal femur จัดขาอีกข้างไว้ด้านหน้า)",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางขา ตั้งฉากกับแผ่นรับแสงเอกซเรย์ (Perpendicular to the midfemur and the center of the IR)",
+      "landmarks": [
+        "mid-femur"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 70,
+      "mAs": 5,
+      "sidInch": 40,
+      "grid": false
+    },
+    "confusableWith": [
+      "jartee-femur-ap",
+      "jartee-femur-lateral-cross-table"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-femur-lateral.webp",
+      "kind": "composite",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-femur-lateral.webp"
+    }
+  },
+  {
+    "id": "jartee-femur-lateral-cross-table",
+    "chapter": "jartee-lower-1.2",
+    "section": "2.2.9.3",
+    "page": 78,
+    "referencePages": [
+      78,
+      79
+    ],
+    "region": "femur",
+    "name": "Femur Lateral Cross-Table",
+    "positioningTh": "ถ่ายแบบ Lateromedial projection ผู้ป่วยนอนหงายบนเตียงเอาต้นขาข้างที่เจ็บลงบนโฟมหรือวัสดุโปร่งรังสี แผ่นรับภาพวางตั้งฉากเตียงชิดขาด้านใน ให้แนวแกนกลางของต้นขาขนานกับแนวยาวของฟิล์ม ไม่ขยับเท้าขณะถ่ายเอกซเรย์",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ จุดกึ่งกลางต้นขา ตั้งฉากกับแผ่นรับแสงเอกซเรย์",
+      "landmarks": [
+        "mid-femur"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": 70,
+      "mAs": 5,
+      "sidInch": 40,
+      "grid": false
+    },
+    "tipTh": "หมายเหตุ: หน้า 79 ในไฟล์ PDF ต้นฉบับเป็นหน้าซ้ำของหน้า 78 (2.2.9.3 Femur Lateral cross table)",
+    "confusableWith": [
+      "jartee-femur-ap",
+      "jartee-femur-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/jartee-lower-1-2-jartee-femur-lateral-cross-table.webp",
+      "kind": "photo",
+      "xray": "/img/xray/jartee-lower-1-2-jartee-femur-lateral-cross-table.webp"
+    }
   }
 ];

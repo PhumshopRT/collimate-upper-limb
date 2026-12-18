@@ -16,8 +16,10 @@ const STORE_SETTINGS = "collimate-settings-v1";
 const chapterOptions = [
   { id: "1.1" as const, title: "Upperlim 1.1", subtitle: "Finger → Elbow", detail: "บทที่สอบไปแล้ว", limb: "upper" as const, totalPages: 57 },
   { id: "1.2" as const, title: "Upperlim 1.2", subtitle: "Humerus → AC Joint", detail: "ท่าที่เหลือในเอกสาร", limb: "upper" as const, totalPages: 57 },
-  { id: "lower-1.1" as const, title: "Lowerlim 1.1", subtitle: "Toe → Ankle", detail: "นิ้วเท้า เท้า ส้นเท้า ข้อเท้า", limb: "lower" as const, totalPages: 69 },
-  { id: "lower-1.2" as const, title: "Lowerlim 1.2", subtitle: "Lower Leg → Femur", detail: "ปลายขา เข่า สะบ้า ต้นขา", limb: "lower" as const, totalPages: 69 },
+  { id: "lower-1.1" as const, title: "Lowerlim 1.1", subtitle: "Toe → Ankle", detail: "นิ้วเท้า เท้า ส้นเท้า ข้อเท้า (อ.สมพัน)", limb: "lower" as const, totalPages: 69 },
+  { id: "lower-1.2" as const, title: "Lowerlim 1.2", subtitle: "Lower Leg → Femur", detail: "ปลายขา เข่า สะบ้า ต้นขา (อ.สมพัน)", limb: "lower" as const, totalPages: 69 },
+  { id: "jartee-lower-1.1" as const, title: "Lowerlim 1.1 (ของจารตี๋)", subtitle: "Toe → Ankle", detail: "นิ้วเท้า · Sesamoid · เท้า · ส้นเท้า · ข้อเท้า", limb: "lower" as const, totalPages: 79 },
+  { id: "jartee-lower-1.2" as const, title: "Lowerlim 1.2 (ของจารตี๋)", subtitle: "Lower Leg → Femur", detail: "ปลายขา · เข่า · สะบ้า · ต้นขา · Cross-table", limb: "lower" as const, totalPages: 79 },
 ];
 function chapterMeta(id: string | null | undefined) {
   return chapterOptions.find((c) => c.id === id) ?? chapterOptions[0];
@@ -43,6 +45,7 @@ function angleLabel(toward: string) {
       feet: "ไปทางเท้า",
       shoulder: "เข้าทางหัวไหล่",
       ankle: "ไปทางข้อเท้า",
+      heel: "ไปทางส้นเท้า",
       "perpendicular-lower-leg": "ตั้งฉากกับแนวกระดูกปลายขา",
       perpendicular: "ตั้งฉากกับแผ่นรับภาพ",
       none: "ตั้งฉากกับแผ่นรับภาพ",
@@ -129,13 +132,13 @@ function PositioningAnswer({ position }: { position: Position }) {
           )}
         </article>
       </section>
-      {position.images.crDiagram && (
+      {(position.images.crDiagram || position.images.referenceDiagram) && (
         <figure className="cr-diagram">
           <figcaption>
-            <span>CR / POSITION DIAGRAM · {sourcePageLabel(position)}</span>
+            <span>{position.images.crDiagram ? "CR / POSITION DIAGRAM" : "REFERENCE DIAGRAM"} · {sourcePageLabel(position)}</span>
             <span>ภาพประกอบจากสไลด์</span>
           </figcaption>
-          <img src={asset(position.images.crDiagram)} alt={`แผนภาพแนวลำรังสีอ้างอิง ${position.name}`} loading="lazy" />
+          <img src={asset((position.images.crDiagram || position.images.referenceDiagram)!)} alt={`แผนภาพแนวลำรังสีอ้างอิง ${position.name}`} loading="lazy" />
         </figure>
       )}
     </>
@@ -342,7 +345,7 @@ function Home() {
         <div className="zone-grid">
           {chapterRegions.map((r, i) => {
             const list = chapterPositions.filter((p) => p.region === r.id);
-            const mastery = Math.round((boxAverage(r.id, positions) - 1) / 4 * 100);
+            const mastery = Math.round((boxAverage(r.id, chapterPositions) - 1) / 4 * 100);
             return (
               <Link key={r.id} to={`/study?mode=A&${chapterParam}&region=${r.id}&count=${settings.sessionSize}`} className="zone-card">
                 <div className="zone-line">
@@ -745,7 +748,7 @@ function Study() {
                     <button disabled={Boolean(grade)} onClick={() => setTech((t) => ({ ...t, kVp: Math.min(90, t.kVp + 1) }))}>+</button>
                   </div>
                   <div className="quick-values">
-                    {[40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 75, 80].map((v) => (
+                    {[40, 42, 44, 46, 48, 50, 52, 54, 55, 56, 58, 60, 62, 64, 66, 68, 70, 72, 75, 80].map((v) => (
                       <button key={v} className={tech.kVp === v ? "selected" : ""} disabled={Boolean(grade)} onClick={() => setTech((t) => ({ ...t, kVp: v }))}>{v}</button>
                     ))}
                   </div>

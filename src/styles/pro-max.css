@@ -357,6 +357,11 @@ select:focus-visible {
 }
 
 .detail-image {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: min(86vh, 660px);
+  padding: 16px;
   background: #090e14;
 }
 
@@ -1103,8 +1108,11 @@ select:focus-visible {
   }
 
   .detail-image {
+    position: static;
+    align-self: stretch;
     min-height: 0;
     height: clamp(180px, 40svh, 300px);
+    padding: 8px;
   }
 
   .detail-image img {
@@ -1262,7 +1270,7 @@ select:focus-visible {
 .chapter-option-top b{color:var(--ink-3);font:10px var(--font-mono);white-space:nowrap}
 .chapter-option>strong{font:500 19px/1.25 var(--font-display)}
 .chapter-option>small{color:var(--ink-3);font-size:12px}
-.atlas-chapters{display:flex;gap:8px;margin:20px 0 10px;overflow-x:auto;padding:2px 1px 8px;scrollbar-width:thin}
+.atlas-chapters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 10px;padding:2px 1px 8px}
 .atlas-chapters button{display:flex;align-items:center;gap:12px;min-height:42px;padding:8px 13px;border:1px solid var(--line);background:#10151b;color:var(--ink-2);font:500 12px var(--font-body);white-space:nowrap;cursor:pointer}
 .atlas-chapters button.selected{border-color:var(--collimator);background:#ffb54712;color:var(--collimator)}
 .atlas-chapters small{color:var(--ink-3);font:10px var(--font-mono)}
