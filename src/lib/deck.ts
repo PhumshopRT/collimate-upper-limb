@@ -17,7 +17,7 @@ const shuffle = <T,>(a:T[]) => {
 export function distractors(target: Position, chapter: Chapter = target.chapter) {
   const group=confusableGroups.find(g=>(g as readonly string[]).includes(target.id)) ?? [];
   const groupIds=group as readonly string[];
-  const adjacent:Record<string,string[]>={finger:["thumb"],thumb:["finger","hand"],hand:["thumb","wrist"],wrist:["hand","forearm"],forearm:["wrist","elbow"],elbow:["forearm","humerus"],humerus:["elbow","shoulder"],shoulder:["humerus","scapula","clavicle","ac-joint"],scapula:["shoulder","clavicle"],clavicle:["shoulder","scapula","ac-joint"],"ac-joint":["shoulder","clavicle"]};
+  const adjacent:Record<string,string[]>={finger:["thumb"],thumb:["finger","hand"],hand:["thumb","wrist"],wrist:["hand","forearm"],forearm:["wrist","elbow"],elbow:["forearm","humerus"],humerus:["elbow","shoulder"],shoulder:["humerus","scapula","clavicle","ac-joint"],scapula:["shoulder","clavicle"],clavicle:["shoulder","scapula","ac-joint"],"ac-joint":["shoulder","clavicle"],toe:["foot"],foot:["toe","calcaneus","ankle"],calcaneus:["foot","ankle"],ankle:["foot","calcaneus","lower-leg"],"lower-leg":["ankle","knee","femur"],knee:["lower-leg","patella","femur"],patella:["knee","femur"],femur:["knee","patella","lower-leg"]};
   const inGroup=positions.filter(p=>p.chapter===chapter&&p.id!==target.id&&groupIds.includes(p.id));
   const sameRegion=positions.filter(p=>p.chapter===chapter&&p.id!==target.id&&p.region===target.region&&!groupIds.includes(p.id));
   const adjacentRegion=positions.filter(p=>p.chapter===chapter&&p.id!==target.id&&adjacent[target.region]?.includes(p.region));

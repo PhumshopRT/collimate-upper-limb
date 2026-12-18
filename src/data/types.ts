@@ -1,15 +1,82 @@
-export type Chapter = "1.1" | "1.2";
-export type Region = "finger" | "thumb" | "hand" | "wrist" | "forearm" | "elbow" | "humerus" | "shoulder" | "scapula" | "clavicle" | "ac-joint";
+export type Chapter = "1.1" | "1.2" | "lower-1.1" | "lower-1.2";
+export type Region =
+  | "finger"
+  | "thumb"
+  | "hand"
+  | "wrist"
+  | "forearm"
+  | "elbow"
+  | "humerus"
+  | "shoulder"
+  | "scapula"
+  | "clavicle"
+  | "ac-joint"
+  | "toe"
+  | "foot"
+  | "calcaneus"
+  | "ankle"
+  | "lower-leg"
+  | "knee"
+  | "patella"
+  | "femur";
 export type Landmark =
-  | "pip" | "mcp1" | "mcp2" | "mcp3" | "mcp5-both"
-  | "midcarpal" | "scaphoid" | "radial-styloid" | "base-mc3"
-  | "mid-forearm" | "mid-elbow" | "lateral-epicondyle"
-  | "mid-humerus" | "coracoid-process" | "medial-border-scapula" | "humeral-head"
-  | "shoulder-joint" | "axilla" | "mid-scapula" | "superior-angle-scapula"
-  | "mid-clavicle" | "inferior-clavicle" | "ac-joint" | "midline-ac-joints" | "midline-clavicles"
-  | "one-inch-inferior-coracoid" | "two-inches-inferior-coracoid" | "midline-inferior-clavicles" | "surgical-neck-humerus";
+  | "pip"
+  | "mcp1"
+  | "mcp2"
+  | "mcp3"
+  | "mcp5-both"
+  | "midcarpal"
+  | "scaphoid"
+  | "radial-styloid"
+  | "base-mc3"
+  | "mid-forearm"
+  | "mid-elbow"
+  | "lateral-epicondyle"
+  | "mid-humerus"
+  | "coracoid-process"
+  | "medial-border-scapula"
+  | "humeral-head"
+  | "shoulder-joint"
+  | "axilla"
+  | "mid-scapula"
+  | "superior-angle-scapula"
+  | "mid-clavicle"
+  | "inferior-clavicle"
+  | "ac-joint"
+  | "midline-ac-joints"
+  | "midline-clavicles"
+  | "one-inch-inferior-coracoid"
+  | "two-inches-inferior-coracoid"
+  | "midline-inferior-clavicles"
+  | "surgical-neck-humerus"
+  | "mtp1"
+  | "mtp3"
+  | "pip-toe"
+  | "base-mt3"
+  | "posterior-ankle"
+  | "one-inch-inferior-medial-malleolus"
+  | "midway-malleoli"
+  | "through-malleoli"
+  | "mid-lower-leg"
+  | "half-inch-below-patella-apex"
+  | "one-inch-below-medial-epicondyle"
+  | "intercondylar-fossa"
+  | "mid-femur";
 
-export interface BeamAngle { deg: string; toward: string; }
+export interface BeamAngle {
+  deg: string;
+  toward: string;
+}
+
+export type ValueOrRange = number | [number, number];
+
+export interface Exposure {
+  kVp: ValueOrRange;
+  mAs: ValueOrRange;
+  sidInch: number | number[] | null;
+  grid: boolean | null;
+  gridNoteTh?: string;
+}
 
 export interface Position {
   id: string;
@@ -27,8 +94,14 @@ export interface Position {
     angleOptions?: BeamAngle[];
     targets: { x: number; y: number; r: number }[];
   };
-  exposure: null | { kVp: number; mAs: number; sidInch: number | number[]; grid: boolean | null };
-  images: { photo: string; photoClean?: string; crDiagram?: string; xray?: string; kind?: "photo" | "diagram" | "xray" | "composite" };
+  exposure: Exposure | null;
+  images: {
+    photo: string;
+    photoClean?: string;
+    crDiagram?: string;
+    xray?: string;
+    kind?: "photo" | "diagram" | "xray" | "composite";
+  };
   confusableWith: string[];
   tipTh?: string;
 }

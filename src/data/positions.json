@@ -1737,5 +1737,1379 @@
       "crDiagram": "/img/clean/upperlim-12-ac-joint-ap-axial.webp",
       "xray": "/img/xray/upperlim-12-ac-joint-ap-axial.webp"
     }
+  },
+  {
+    "id": "lower-toe-ap-axial",
+    "chapter": "lower-1.1",
+    "section": "L1.1",
+    "page": 8,
+    "referencePages": [
+      8,
+      9,
+      6
+    ],
+    "region": "toe",
+    "name": "Toe AP / AP Axial",
+    "positioningTh": "เทคนิคที่ 1: ให้ผู้ป่วยนั่งบนเตียงเอกซเรย์ ชันเข่าขึ้น วางนิ้วเท้าข้างที่เจ็บบนแผ่นรับภาพ จัดหลอดเอียงทำมุม 15° ไปทางข้อเท้า · เทคนิคที่ 2: คล้ายเทคนิคที่ 1 แต่วางนิ้วเท้าข้างที่เจ็บบนแผ่นโฟมเอียง 15° แล้วจัดหลอดตั้งฉาก (0°) กับแผ่นรับภาพ",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงผ่านข้อต่อกระดูกนิ้วเท้าและกระดูกฝ่าเท้าที่ 3 (3rd MTP joint) · เอียงหลอด 15° ไปทางข้อเท้า หรือตั้งฉาก 0° เมื่อวางบนโฟมเอียง 15°",
+      "landmarks": [
+        "mtp3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "15",
+        "toward": "ankle"
+      },
+      "angleOptions": [
+        {
+          "deg": "0",
+          "toward": "none"
+        }
+      ]
+    },
+    "exposure": {
+      "kVp": [
+        40,
+        45
+      ],
+      "mAs": [
+        2,
+        4
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "หมายเหตุ: สไลด์หน้า 9 เดิมพิมพ์หัวข้อ PA และขีดแก้เป็น AP · ค่า Exposure จากตารางสรุปหน้า 6 (8×10 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-toe-ap-oblique",
+      "lower-toe-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-toe-ap-axial.webp",
+      "kind": "composite",
+      "xray": "/img/xray/lower-1-1-lower-toe-ap-axial.webp"
+    }
+  },
+  {
+    "id": "lower-toe-ap-oblique",
+    "chapter": "lower-1.1",
+    "section": "L1.2",
+    "page": 10,
+    "referencePages": [
+      10,
+      6
+    ],
+    "region": "toe",
+    "name": "Toe AP Oblique (Medial Rotation)",
+    "positioningTh": "ให้ผู้ป่วยนั่งบนเตียงเอกซเรย์ ชันเข่าขึ้น เอียงขาและฝ่าเท้าไปทางด้านในลำตัว จนกระทั่งฝ่าเท้าทำมุมกับแผ่นรับภาพประมาณ 30–45°",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพตรงข้อต่อระหว่างกระดูกฝ่าเท้าและกระดูกนิ้วเท้าที่ 3",
+      "landmarks": [
+        "mtp3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        40,
+        45
+      ],
+      "mAs": [
+        2,
+        4
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 6 (8×10 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-toe-ap-axial",
+      "lower-toe-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-toe-ap-oblique.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-toe-ap-oblique.webp"
+    }
+  },
+  {
+    "id": "lower-toe-lateral",
+    "chapter": "lower-1.1",
+    "section": "L1.3",
+    "page": 11,
+    "referencePages": [
+      11,
+      6
+    ],
+    "region": "toe",
+    "name": "Toe Lateral",
+    "positioningTh": "ให้ผู้ป่วยนอนตะแคงข้าง โดยคำนึงถึงนิ้วเท้าที่เจ็บควรอยู่ชิดแผ่นรับภาพมากที่สุด แล้วใช้อุปกรณ์ในการแยกนิ้วออกจากกัน",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพตรงข้อต่อระหว่างกระดูกฝ่าเท้าและกระดูกนิ้วเท้าที่ 1 (1st MTP) หรือข้อต่อส่วนต้นของกระดูกนิ้วเท้าที่ 1 (1st PIP ตามข้อความในสไลด์)",
+      "landmarks": [
+        "mtp1",
+        "pip-toe"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        40,
+        45
+      ],
+      "mAs": [
+        2,
+        4
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 6 (8×10 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-toe-ap-axial",
+      "lower-toe-ap-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-toe-lateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-toe-lateral.webp"
+    }
+  },
+  {
+    "id": "lower-toe-lateral-great",
+    "chapter": "lower-1.1",
+    "section": "L1.4",
+    "page": 12,
+    "region": "toe",
+    "name": "Lateral Great Toe (1st)",
+    "positioningTh": "สไลด์หน้า 12 แสดงภาพตัวอย่าง Lateral great toe (Mediolateral หรือ lateromedial) ไม่มีข้อความคำอธิบายการจัดท่าเพิ่มเติม (ดูหลักการรวมที่ Toe Lateral หน้า 11)",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-toe-lateral-2nd",
+      "lower-toe-lateral-3rd",
+      "lower-toe-lateral-4th",
+      "lower-toe-lateral-5th"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-toe-lateral-great.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-toe-lateral-great.webp"
+    }
+  },
+  {
+    "id": "lower-toe-lateral-2nd",
+    "chapter": "lower-1.1",
+    "section": "L1.5",
+    "page": 13,
+    "region": "toe",
+    "name": "Lateral Second Toe (2nd)",
+    "positioningTh": "สไลด์หน้า 13 แสดงภาพตัวอย่างและภาพเอกซเรย์ Lateral second toe ไม่มีข้อความคำอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-toe-lateral-great",
+      "lower-toe-lateral-3rd",
+      "lower-toe-lateral-4th",
+      "lower-toe-lateral-5th"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-toe-lateral-2nd.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-toe-lateral-2nd.webp"
+    }
+  },
+  {
+    "id": "lower-toe-lateral-3rd",
+    "chapter": "lower-1.1",
+    "section": "L1.6",
+    "page": 14,
+    "region": "toe",
+    "name": "Lateral Third Toe (3rd)",
+    "positioningTh": "สไลด์หน้า 14 แสดงภาพตัวอย่างและภาพเอกซเรย์ Lateral third toe ไม่มีข้อความคำอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-toe-lateral-great",
+      "lower-toe-lateral-2nd",
+      "lower-toe-lateral-4th",
+      "lower-toe-lateral-5th"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-toe-lateral-3rd.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-toe-lateral-3rd.webp"
+    }
+  },
+  {
+    "id": "lower-toe-lateral-4th",
+    "chapter": "lower-1.1",
+    "section": "L1.7",
+    "page": 15,
+    "region": "toe",
+    "name": "Lateral Fourth Toe (4th)",
+    "positioningTh": "สไลด์หน้า 15 แสดงภาพตัวอย่างและภาพเอกซเรย์ Lateral fourth toe ไม่มีข้อความคำอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-toe-lateral-great",
+      "lower-toe-lateral-2nd",
+      "lower-toe-lateral-3rd",
+      "lower-toe-lateral-5th"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-toe-lateral-4th.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-toe-lateral-4th.webp"
+    }
+  },
+  {
+    "id": "lower-toe-lateral-5th",
+    "chapter": "lower-1.1",
+    "section": "L1.8",
+    "page": 16,
+    "region": "toe",
+    "name": "Lateral Fifth Toe (5th)",
+    "positioningTh": "สไลด์หน้า 16 แสดงภาพตัวอย่างและภาพเอกซเรย์ Lateral fifth toe ไม่มีข้อความคำอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-toe-lateral-great",
+      "lower-toe-lateral-2nd",
+      "lower-toe-lateral-3rd",
+      "lower-toe-lateral-4th"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-toe-lateral-5th.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-toe-lateral-5th.webp"
+    }
+  },
+  {
+    "id": "lower-foot-ap-axial",
+    "chapter": "lower-1.1",
+    "section": "L2.1",
+    "page": 17,
+    "referencePages": [
+      17,
+      19,
+      6
+    ],
+    "region": "foot",
+    "name": "Foot AP / AP Axial",
+    "positioningTh": "ให้ผู้ป่วยนั่งบนเตียงเอกซเรย์ ชันเข่าขึ้น วางเท้าข้างที่เจ็บบนแผ่นรับภาพ",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพ (0°) หรือเอียงทำมุม 10° กับแนวดิ่งไปทางข้อเท้า ที่ฐานกระดูกฝ่าเท้าที่ 3",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      },
+      "angleOptions": [
+        {
+          "deg": "10",
+          "toward": "ankle"
+        }
+      ]
+    },
+    "exposure": {
+      "kVp": [
+        46,
+        50
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "หน้า 19 แสดงภาพประกอบและเอกซเรย์ AP axial foot เอียง 10° (posterior angulation) · หมายเหตุ: สไลด์หน้า 18 พิมพ์หัวข้อว่า AP oblique foot. แต่ภาพเป็นแนว AP/DP · ค่า Exposure จากตารางหน้า 6 (10×12 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-foot-ap-oblique",
+      "lower-foot-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-foot-ap-axial.webp",
+      "kind": "composite",
+      "xray": "/img/xray/lower-1-1-lower-foot-ap-axial.webp"
+    }
+  },
+  {
+    "id": "lower-foot-ap-oblique",
+    "chapter": "lower-1.1",
+    "section": "L2.2",
+    "page": 20,
+    "referencePages": [
+      20,
+      21,
+      6
+    ],
+    "region": "foot",
+    "name": "Foot AP Oblique (Medial Rotation)",
+    "positioningTh": "ให้ผู้ป่วยนั่งบนเตียงเอกซเรย์ ชันเข่าขึ้น วางเท้าข้างที่เจ็บบนแผ่นรับภาพ เลือกหมุนขาเข้าด้านใน (Medial rotation) จนกระทั่งฝ่าเท้าทำมุม 30° กับแผ่นรับภาพ",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่ฐานกระดูกฝ่าเท้าที่ 3",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        46,
+        50
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 6 (10×12 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-foot-ap-axial",
+      "lower-foot-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-foot-ap-oblique.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-foot-ap-oblique.webp"
+    }
+  },
+  {
+    "id": "lower-foot-lateral",
+    "chapter": "lower-1.1",
+    "section": "L2.3",
+    "page": 22,
+    "referencePages": [
+      22,
+      27,
+      6
+    ],
+    "region": "foot",
+    "name": "Foot Lateral",
+    "positioningTh": "ให้ผู้ป่วยนอนตะแคงบนเตียงเอกซเรย์ วางด้านข้างของเท้าข้างที่เจ็บชิดแผ่นรับภาพ เลือกวางด้านใน (Lateromedial) หรือด้านนอก (Mediolateral) ก็ได้ขึ้นอยู่กับพยาธิสภาพ หลังจากนั้นหนุนข้อเข่าและงอฝ่าเท้าให้ตั้งฉากกับขา",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่ฐานกระดูกฝ่าเท้าที่ 3",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        46,
+        50
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 6 (10×12 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-foot-ap-axial",
+      "lower-foot-ap-oblique"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-foot-lateral.webp",
+      "kind": "composite",
+      "xray": "/img/xray/lower-1-1-lower-foot-lateral.webp"
+    }
+  },
+  {
+    "id": "lower-sesamoid-lewis",
+    "chapter": "lower-1.1",
+    "section": "L2.4",
+    "page": 24,
+    "referencePages": [
+      23,
+      24
+    ],
+    "region": "foot",
+    "name": "Sesamoid Tangential (Lewis Method)",
+    "positioningTh": "ให้ผู้ป่วยนอนคว่ำบนเตียงเอกซเรย์ วางฝ่าเท้าข้างที่เจ็บบนแผ่นรับภาพ งอนิ้วเท้าให้ปุ่มกระดูกนิ้วเท้าที่ 1 ตั้งฉากกับแผ่นรับภาพ",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่ปุ่มกระดูกนิ้วเท้าที่ 1",
+      "landmarks": [
+        "mtp1"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": null,
+    "tipTh": "Additional view กระดูกในเอ็นกล้ามเนื้อ (Sesamoid) · 1 ใน 3 เทคนิค Tangential (Lewis, Holly, Causton) · ตารางหน้า 6 ไม่ได้ระบุค่า Exposure แยก",
+    "confusableWith": [
+      "lower-sesamoid-holly",
+      "lower-sesamoid-causton"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-sesamoid-lewis.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-sesamoid-lewis.webp"
+    }
+  },
+  {
+    "id": "lower-sesamoid-holly",
+    "chapter": "lower-1.1",
+    "section": "L2.5",
+    "page": 25,
+    "referencePages": [
+      23,
+      25
+    ],
+    "region": "foot",
+    "name": "Sesamoid Tangential (Holly Method)",
+    "positioningTh": "ให้ผู้ป่วยนั่งบนเตียงเอกซเรย์ วางส้นเท้าข้างที่เจ็บบนแผ่นรับภาพ จัดฝ่าเท้าทำมุม 75° กับแนวระดับ ใช้แถบผ้าดึงนิ้วเท้าเข้าหาตัว",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่ปุ่มกระดูกนิ้วเท้าที่ 1",
+      "landmarks": [
+        "mtp1"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": null,
+    "tipTh": "Additional view Sesamoid (Tangential) · ตารางหน้า 6 ไม่ได้ระบุค่า Exposure แยก",
+    "confusableWith": [
+      "lower-sesamoid-lewis",
+      "lower-sesamoid-causton"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-sesamoid-holly.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-sesamoid-holly.webp"
+    }
+  },
+  {
+    "id": "lower-sesamoid-causton",
+    "chapter": "lower-1.1",
+    "section": "L2.6",
+    "page": 26,
+    "referencePages": [
+      23,
+      26
+    ],
+    "region": "foot",
+    "name": "Sesamoid Tangential (Causton Method)",
+    "positioningTh": "ให้ผู้ป่วยนอนตะแคงบนเตียงเอกซเรย์ จัดฝ่าเท้าข้างที่เจ็บให้ด้านในฝ่าเท้าอยู่ชิดแผ่นรับภาพ จัดให้กระดูกนิ้วเท้าที่ 1 ตั้งฉากกับแผ่นรับภาพ",
+    "cr": {
+      "textTh": "เอียงหลอดทำมุม 40° กับแนวตั้งไปทางข้อเท้า ให้จุดกึ่งกลางแสงลงที่ปุ่มกระดูกนิ้วเท้าที่ 1",
+      "landmarks": [
+        "mtp1"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "40",
+        "toward": "ankle"
+      }
+    },
+    "exposure": null,
+    "tipTh": "Additional view Sesamoid (Tangential) · ตารางหน้า 6 ไม่ได้ระบุค่า Exposure แยก",
+    "confusableWith": [
+      "lower-sesamoid-lewis",
+      "lower-sesamoid-holly"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-sesamoid-causton.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-sesamoid-causton.webp"
+    }
+  },
+  {
+    "id": "lower-foot-wb-lateral",
+    "chapter": "lower-1.1",
+    "section": "L2.7",
+    "page": 28,
+    "referencePages": [
+      28,
+      29
+    ],
+    "region": "foot",
+    "name": "Weight-Bearing Lateral Foot",
+    "positioningTh": "Additional view: สไลด์หน้า 28–29 แสดงภาพยืนถ่าย Weight-bearing lateral foot (หน้า 29 แสดง Longitudinal arch และสเกลวัดเซนติเมตรบนแท่นยืน) ไม่มีข้อความอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-foot-wb-ap",
+      "lower-ankle-wb-ap"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-foot-wb-lateral.webp",
+      "kind": "composite",
+      "xray": "/img/xray/lower-1-1-lower-foot-wb-lateral.webp"
+    }
+  },
+  {
+    "id": "lower-foot-wb-ap",
+    "chapter": "lower-1.1",
+    "section": "L2.8",
+    "page": 30,
+    "referencePages": [
+      30,
+      31
+    ],
+    "region": "foot",
+    "name": "Weight-Bearing AP Both Feet (Standing)",
+    "positioningTh": "Additional view: สไลด์หน้า 30–31 แสดงภาพยืนถ่าย Weight-bearing AP ทั้งสองเท้าพร้อมกัน (ในภาพ B แสดงแนวลูกศรเอียง 10°) ไม่มีข้อความอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-foot-wb-lateral",
+      "lower-ankle-wb-ap"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-foot-wb-ap.webp",
+      "kind": "composite",
+      "xray": "/img/xray/lower-1-1-lower-foot-wb-ap.webp"
+    }
+  },
+  {
+    "id": "lower-calcaneus-axial-plantodorsal",
+    "chapter": "lower-1.1",
+    "section": "L3.1",
+    "page": 32,
+    "referencePages": [
+      32,
+      34,
+      6
+    ],
+    "region": "calcaneus",
+    "name": "Calcaneus Axial (Plantodorsal)",
+    "positioningTh": "ให้ผู้ป่วยนอนหงาย วางส้นเท้าข้างที่เจ็บบนแผ่นรับภาพ ดึงปลายเท้าเข้าหาตัวโดยใช้ผ้า จนกระทั่งระนาบฝ่าเท้าตั้งฉากกับแผ่นรับภาพ",
+    "cr": {
+      "textTh": "เอียงหลอดทำมุม 40° กับแนวดิ่งไปทางศีรษะ ให้จุดกึ่งกลางแสงผ่านฐานกระดูกฝ่าเท้าที่ 3",
+      "landmarks": [
+        "base-mt3"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "40",
+        "toward": "head"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        50,
+        55
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 6 (8×10 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-calcaneus-axial-dorsoplantar",
+      "lower-calcaneus-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-calcaneus-axial-plantodorsal.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-calcaneus-axial-plantodorsal.webp"
+    }
+  },
+  {
+    "id": "lower-calcaneus-axial-dorsoplantar",
+    "chapter": "lower-1.1",
+    "section": "L3.2",
+    "page": 33,
+    "referencePages": [
+      33,
+      6
+    ],
+    "region": "calcaneus",
+    "name": "Calcaneus Axial (Dorsoplantar)",
+    "positioningTh": "ให้ผู้ป่วยนอนคว่ำ วางข้อเท้าข้างที่เจ็บบนถุงทราย งอข้อเท้าเข้าหาลำตัว (Dorsiflexion) ฝ่าเท้าวางตามยาวบนแผ่นรับภาพที่ตั้งฉากกับเตียง",
+    "cr": {
+      "textTh": "เอียงหลอดทำมุม 40° กับแนวดิ่งไปทางเท้า ให้จุดกึ่งกลางแสงลงที่ด้านหลังของข้อเท้า",
+      "landmarks": [
+        "posterior-ankle"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "40",
+        "toward": "feet"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        50,
+        55
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 6 (8×10 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-calcaneus-axial-plantodorsal",
+      "lower-calcaneus-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-calcaneus-axial-dorsoplantar.webp",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "lower-calcaneus-lateral",
+    "chapter": "lower-1.1",
+    "section": "L3.3",
+    "page": 35,
+    "referencePages": [
+      35,
+      36,
+      6
+    ],
+    "region": "calcaneus",
+    "name": "Calcaneus Lateral",
+    "positioningTh": "ให้ผู้ป่วยนอนหงายหรือนั่งบนเตียงเอกซเรย์ วางด้านข้างส้นเท้าด้านนอกข้างที่เจ็บบนแผ่นรับภาพ",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่ 1 นิ้วใต้ตาตุ่มด้านในไปทางฝ่าเท้า",
+      "landmarks": [
+        "one-inch-inferior-medial-malleolus"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        50,
+        55
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "หมายเหตุ: สไลด์หน้า 36 พิมพ์หัวข้อว่า Lateral ankle, lateromedial. แต่ภาพรังสีและลำดับสไลด์เป็น Calcaneus Lateral · ค่า Exposure จากตารางหน้า 6 (8×10 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-calcaneus-axial-plantodorsal",
+      "lower-calcaneus-axial-dorsoplantar"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-calcaneus-lateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-calcaneus-lateral.webp"
+    }
+  },
+  {
+    "id": "lower-ankle-ap",
+    "chapter": "lower-1.1",
+    "section": "L4.1",
+    "page": 37,
+    "referencePages": [
+      37,
+      7
+    ],
+    "region": "ankle",
+    "name": "Ankle AP",
+    "positioningTh": "ให้ผู้ป่วยนอนหงายหรือนั่งบนเตียงเอกซเรย์ วางข้อเท้าข้างที่เจ็บบนแผ่นรับภาพ โดยจัดให้แนวตาตุ่มทั้งสองขนานกับแผ่นรับภาพ",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพระหว่างตาตุ่มทั้งสอง",
+      "landmarks": [
+        "midway-malleoli"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        50,
+        55
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 7 (8×10 นิ้ว แบ่ง 2 ภาพ หรือ 7×17 นิ้ว แบ่ง 3 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-ankle-lateral",
+      "lower-ankle-ap-oblique-45",
+      "lower-ankle-mortise"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-ankle-ap.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-ankle-ap.webp"
+    }
+  },
+  {
+    "id": "lower-ankle-lateral",
+    "chapter": "lower-1.1",
+    "section": "L4.2",
+    "page": 38,
+    "referencePages": [
+      38,
+      7
+    ],
+    "region": "ankle",
+    "name": "Ankle Lateral",
+    "positioningTh": "ให้ผู้ป่วยนอนตะแคงบนเตียงเอกซเรย์ วางข้อเท้าข้างที่เจ็บบนแผ่นรับภาพ โดยส่วนใหญ่จะเลือกตาตุ่มด้านนอกอยู่ชิดแผ่นรับภาพ เพราะจะทำให้ผู้ป่วยรู้สึกสบายกว่า",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพผ่านตาตุ่มทั้งสอง",
+      "landmarks": [
+        "through-malleoli"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        50,
+        55
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 7 (ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-ankle-ap",
+      "lower-ankle-ap-oblique-45",
+      "lower-ankle-mortise"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-ankle-lateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-ankle-lateral.webp"
+    }
+  },
+  {
+    "id": "lower-ankle-ap-oblique-45",
+    "chapter": "lower-1.1",
+    "section": "L4.3",
+    "page": 39,
+    "referencePages": [
+      39,
+      41,
+      42,
+      7
+    ],
+    "region": "ankle",
+    "name": "Ankle AP Oblique (45° Medial Rotation)",
+    "positioningTh": "เทคนิคที่ 1 ประเมินพยาธิสภาพบริเวณข้อต่อระหว่างกระดูกแข้งและกระดูกน่อง (Tibiofibular joint) · ให้ผู้ป่วยนอนหงายหรือนั่งบนเตียงเอกซเรย์ วางข้อเท้าข้างที่เจ็บบนแผ่นรับภาพ หมุนขาเข้าด้านในลำตัว 45°",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพระหว่างตาตุ่มทั้งสอง",
+      "landmarks": [
+        "midway-malleoli"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        50,
+        55
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ใช้ประเมิน Tibiofibular joint (เทียบมุมหมุนกับ Mortise 15–20° ในหน้า 42) · ค่า Exposure จากตารางหน้า 7 (ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-ankle-ap",
+      "lower-ankle-lateral",
+      "lower-ankle-mortise"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-ankle-ap-oblique-45.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-ankle-ap-oblique-45.webp"
+    }
+  },
+  {
+    "id": "lower-ankle-mortise",
+    "chapter": "lower-1.1",
+    "section": "L4.4",
+    "page": 40,
+    "referencePages": [
+      40,
+      41,
+      42,
+      7
+    ],
+    "region": "ankle",
+    "name": "Ankle AP Oblique · Mortise (15–20°)",
+    "positioningTh": "เทคนิคที่ 2 ประเมินพยาธิสภาพของข้อเท้า (Mortise, เสนอโดย Frank ปี 1991) · จัดท่าคล้ายเทคนิคที่ 1 แต่ให้ผู้ป่วยหมุนขาเข้าด้านในเพียง 15–20°",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพระหว่างตาตุ่มทั้งสอง",
+      "landmarks": [
+        "midway-malleoli"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        50,
+        55
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "เสนอโดย Frank (1991) เพื่อเปิด Ankle mortise joint · ค่า Exposure จากตารางหน้า 7 (ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-ankle-ap",
+      "lower-ankle-lateral",
+      "lower-ankle-ap-oblique-45"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-ankle-mortise.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-ankle-mortise.webp"
+    }
+  },
+  {
+    "id": "lower-ankle-wb-ap",
+    "chapter": "lower-1.1",
+    "section": "L4.5",
+    "page": 43,
+    "region": "ankle",
+    "name": "AP Weight-Bearing Ankles",
+    "positioningTh": "Additional view: สไลด์หน้า 43 แสดงภาพยืนถ่าย AP weight-bearing ankles ไม่มีข้อความอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-foot-wb-lateral",
+      "lower-foot-wb-ap"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-1-lower-ankle-wb-ap.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-1-lower-ankle-wb-ap.webp"
+    }
+  },
+  {
+    "id": "lower-leg-ap",
+    "chapter": "lower-1.2",
+    "section": "L5.1",
+    "page": 44,
+    "referencePages": [
+      44,
+      45,
+      7
+    ],
+    "region": "lower-leg",
+    "name": "Lower Leg (Tibia & Fibula) AP",
+    "positioningTh": "ให้ผู้ป่วยนอนหงายหรือนั่งบนเตียงเอกซเรย์ เหยียดขาข้างที่เจ็บแล้ววางบนแผ่นรับภาพ ควรจัดแผ่นรับภาพให้คลุมตั้งแต่หัวเข่าถึงข้อเท้า (อาจเอียงแผ่นรับภาพแนวทแยงหากขายาว)",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่บริเวณกึ่งกลางปลายขา",
+      "landmarks": [
+        "mid-lower-leg"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        56,
+        60
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 7 (14×17 นิ้ว 1 ภาพ/แบ่ง 2 ภาพ หรือ 7×17 นิ้ว 1 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-leg-lateral",
+      "lower-femur-ap",
+      "lower-femur-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-leg-ap.webp",
+      "kind": "composite",
+      "xray": "/img/xray/lower-1-2-lower-leg-ap.webp"
+    }
+  },
+  {
+    "id": "lower-leg-lateral",
+    "chapter": "lower-1.2",
+    "section": "L5.2",
+    "page": 46,
+    "referencePages": [
+      46,
+      47,
+      7
+    ],
+    "region": "lower-leg",
+    "name": "Lower Leg (Tibia & Fibula) Lateral",
+    "positioningTh": "ให้ผู้ป่วยนอนตะแคงบนเตียงเอกซเรย์ เหยียดขาข้างที่เจ็บวางบนแผ่นรับภาพ ควรจัดแผ่นรับภาพให้คลุมตั้งแต่หัวเข่าถึงข้อเท้า",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่บริเวณกึ่งกลางขา",
+      "landmarks": [
+        "mid-lower-leg"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        56,
+        60
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 7 (ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-leg-ap",
+      "lower-femur-ap",
+      "lower-femur-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-leg-lateral.webp",
+      "kind": "composite",
+      "xray": "/img/xray/lower-1-2-lower-leg-lateral.webp"
+    }
+  },
+  {
+    "id": "lower-knee-ap",
+    "chapter": "lower-1.2",
+    "section": "L6.1",
+    "page": 48,
+    "referencePages": [
+      48,
+      6
+    ],
+    "region": "knee",
+    "name": "Knee AP",
+    "positioningTh": "ให้ผู้ป่วยนอนหงายบนเตียงเอกซเรย์ วางหัวเข่าข้างที่เจ็บบนแผ่นรับภาพ จัดให้แนวปุ่มขนาดเล็กของกระดูกต้นขา (Femoral epicondyles) ขนานกับแผ่นรับภาพ",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงที่ 0.5 นิ้วใต้ยอดกระดูกสะบ้า (Patella apex) (ในภาพระบุ 0°)",
+      "landmarks": [
+        "half-inch-below-patella-apex"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        61,
+        65
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 6 (11×14 นิ้ว หรือ 12×15 นิ้ว แบ่ง 2 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-knee-lateral",
+      "lower-knee-wb-ap"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-knee-ap.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-2-lower-knee-ap.webp"
+    }
+  },
+  {
+    "id": "lower-knee-lateral",
+    "chapter": "lower-1.2",
+    "section": "L6.2",
+    "page": 49,
+    "referencePages": [
+      49,
+      6
+    ],
+    "region": "knee",
+    "name": "Knee Lateral",
+    "positioningTh": "ให้ผู้ป่วยนอนตะแคงตามข้างที่เจ็บบนเตียงเอกซเรย์ วางหัวเข่าบนแผ่นรับภาพ งอหัวเข่าให้แนวปลายขาทำมุมกับแนวกระดูกต้นขาประมาณ 20–30°",
+    "cr": {
+      "textTh": "เอียงหลอดทำมุม 5–7° ไปทางศีรษะ ให้จุดกึ่งกลางแสงลงที่ตำแหน่งใต้ปุ่มกระดูกต้นขาด้านใน (Medial epicondyle) ประมาณ 1 นิ้ว",
+      "landmarks": [
+        "one-inch-below-medial-epicondyle"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "5–7",
+        "toward": "head"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        61,
+        65
+      ],
+      "mAs": [
+        5,
+        8
+      ],
+      "sidInch": null,
+      "grid": false
+    },
+    "tipTh": "ค่า Exposure จากตารางสรุปหน้า 6 (ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-knee-ap",
+      "lower-knee-wb-ap"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-knee-lateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-2-lower-knee-lateral.webp"
+    }
+  },
+  {
+    "id": "lower-knee-holmblad",
+    "chapter": "lower-1.2",
+    "section": "L6.3",
+    "page": 50,
+    "referencePages": [
+      50,
+      51
+    ],
+    "region": "knee",
+    "name": "Intercondylar Fossa PA Axial (Holmblad)",
+    "positioningTh": "Additional view (เสนอโดย Holmblad): ผู้ป่วยจะต้องงอเข่าให้แนวกระดูกต้นขาทำมุม 70° กับแผ่นรับภาพ (หน้า 50 ท่ายืนงอเข่า, หน้า 51 ท่าคุกเข่าบนเตียง)",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่แอ่งข้อเข่า (Intercondylar fossa)",
+      "landmarks": [
+        "intercondylar-fossa"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": null,
+    "tipTh": "Additional view แอ่งข้อเข่า (Intercondylar fossa) · ตารางหน้า 6 ไม่ได้ระบุค่า Exposure แยก",
+    "confusableWith": [
+      "lower-knee-beclere"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-knee-holmblad.webp",
+      "kind": "composite",
+      "xray": "/img/xray/lower-1-2-lower-knee-holmblad.webp"
+    }
+  },
+  {
+    "id": "lower-knee-beclere",
+    "chapter": "lower-1.2",
+    "section": "L6.4",
+    "page": 52,
+    "region": "knee",
+    "name": "Intercondylar Fossa AP Axial (Beclere)",
+    "positioningTh": "เทคนิคเสนอโดย Beclere: ให้ผู้ป่วยนอนหงายบนเตียงเอกซเรย์ ชันเข่าขึ้นจนกระทั่งแนวกระดูกต้นขากับแนวกระดูกปลายขาทำมุม 60° วางแผ่นรับภาพไว้ใต้หัวเข่า",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแนวกระดูกปลายขาที่ 0.5 นิ้วใต้ยอดกระดูกสะบ้า",
+      "landmarks": [
+        "half-inch-below-patella-apex"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "perpendicular-lower-leg"
+      }
+    },
+    "exposure": null,
+    "tipTh": "Additional view แอ่งข้อเข่า (Intercondylar fossa) · ตารางหน้า 6 ไม่ได้ระบุค่า Exposure แยก",
+    "confusableWith": [
+      "lower-knee-holmblad"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-knee-beclere.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-2-lower-knee-beclere.webp"
+    }
+  },
+  {
+    "id": "lower-knee-wb-ap",
+    "chapter": "lower-1.2",
+    "section": "L6.5",
+    "page": 53,
+    "referencePages": [
+      53,
+      54
+    ],
+    "region": "knee",
+    "name": "AP Bilateral Weight-Bearing Knees",
+    "positioningTh": "Additional view: สไลด์หน้า 53–54 แสดงภาพยืนถ่าย AP bilateral weight-bearing knees (หน้า 54 B แสดงเข่าขวาที่ทำ total knee arthroplasty) ไม่มีข้อความอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-knee-ap",
+      "lower-knee-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-knee-wb-ap.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-2-lower-knee-wb-ap.webp"
+    }
+  },
+  {
+    "id": "lower-patella-lateral",
+    "chapter": "lower-1.2",
+    "section": "L7.1",
+    "page": 55,
+    "region": "patella",
+    "name": "Lateral Patella (Mediolateral)",
+    "positioningTh": "สไลด์หน้า 55 แสดงภาพ Lateral patella, mediolateral และภาพเอกซเรย์ ไม่มีข้อความอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-patella-hughston",
+      "lower-patella-merchant",
+      "lower-patella-settegast"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-patella-lateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-2-lower-patella-lateral.webp"
+    }
+  },
+  {
+    "id": "lower-patella-hughston",
+    "chapter": "lower-1.2",
+    "section": "L7.2",
+    "page": 56,
+    "region": "patella",
+    "name": "Tangential Patella (Hughston Method)",
+    "positioningTh": "สไลด์หน้า 56 แสดงภาพ Tangential patella and patellofemoral joint: Hughston method (ภาพระบุมุม 45°) ไม่มีข้อความอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-patella-lateral",
+      "lower-patella-merchant",
+      "lower-patella-settegast"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-patella-hughston.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-2-lower-patella-hughston.webp"
+    }
+  },
+  {
+    "id": "lower-patella-merchant",
+    "chapter": "lower-1.2",
+    "section": "L7.3",
+    "page": 57,
+    "referencePages": [
+      57,
+      58
+    ],
+    "region": "patella",
+    "name": "Tangential Patella (Merchant Method)",
+    "positioningTh": "สไลด์หน้า 57–58 แสดงภาพ Tangential patella and patellofemoral joint: Merchant method (ใช้อุปกรณ์ Axial Viewer, ภาพระบุมุมงอเข่า 40°) ไม่มีข้อความอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-patella-lateral",
+      "lower-patella-hughston",
+      "lower-patella-settegast"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-patella-merchant.webp",
+      "kind": "composite",
+      "xray": "/img/xray/lower-1-2-lower-patella-merchant.webp"
+    }
+  },
+  {
+    "id": "lower-patella-settegast",
+    "chapter": "lower-1.2",
+    "section": "L7.4",
+    "page": 59,
+    "referencePages": [
+      59,
+      60
+    ],
+    "region": "patella",
+    "name": "Tangential Patella (Settegast Method)",
+    "positioningTh": "สไลด์หน้า 59–60 แสดงภาพ Tangential patella and patellofemoral joint: Settegast method (หน้า 60 B แสดง Fracture) ไม่มีข้อความอธิบายการจัดท่า CR หรือ Exposure ในสไลด์",
+    "cr": null,
+    "exposure": null,
+    "confusableWith": [
+      "lower-patella-lateral",
+      "lower-patella-hughston",
+      "lower-patella-merchant"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-patella-settegast.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-2-lower-patella-settegast.webp"
+    }
+  },
+  {
+    "id": "lower-femur-ap",
+    "chapter": "lower-1.2",
+    "section": "L8.1",
+    "page": 61,
+    "referencePages": [
+      61,
+      62,
+      7
+    ],
+    "region": "femur",
+    "name": "Femur AP",
+    "positioningTh": "ให้ผู้ป่วยนอนหงายบนเตียงเอกซเรย์ วางต้นขาข้างที่เจ็บบนแผ่นรับภาพ ควรจัดให้ครอบคลุมทั้งหัวเข่าและสะโพก หมุนขาเข้าด้านในลำตัวประมาณ 15–20°",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่กึ่งกลางกระดูกต้นขา",
+      "landmarks": [
+        "mid-femur"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        66,
+        70
+      ],
+      "mAs": [
+        16,
+        20
+      ],
+      "sidInch": null,
+      "grid": null,
+      "gridNoteTh": "ใช้กริดในกรณีต้นขาใหญ่"
+    },
+    "tipTh": "ตารางหน้า 7 ระบุ 'ใช้กริดในกรณีต้นขาใหญ่' (14×17 นิ้ว 1 ภาพ/แบ่ง 2 ภาพ หรือ 7×17 นิ้ว 1 ภาพ, ไม่ระบุ SID)",
+    "confusableWith": [
+      "lower-leg-ap",
+      "lower-leg-lateral",
+      "lower-femur-lateral"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-femur-ap.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-2-lower-femur-ap.webp"
+    }
+  },
+  {
+    "id": "lower-femur-lateral",
+    "chapter": "lower-1.2",
+    "section": "L8.2",
+    "page": 63,
+    "referencePages": [
+      63,
+      64,
+      65,
+      7
+    ],
+    "region": "femur",
+    "name": "Femur Lateral",
+    "positioningTh": "ให้ผู้ป่วยนอนตะแคงบนเตียงเอกซเรย์ วางต้นขาข้างที่เจ็บบนแผ่นรับภาพ งอหัวเข่าให้แนวปลายขาทำมุมกับแนวกระดูกต้นขาประมาณ 45° ถ้าเป็นไปได้ควรจัดให้ครอบคลุมทั้งข้อเข่ากับข้อสะโพก",
+    "cr": {
+      "textTh": "ให้จุดกึ่งกลางแสงลงตั้งฉากกับแผ่นรับภาพที่กึ่งกลางกระดูกต้นขา",
+      "landmarks": [
+        "mid-femur"
+      ],
+      "targets": [],
+      "angle": {
+        "deg": "0",
+        "toward": "none"
+      }
+    },
+    "exposure": {
+      "kVp": [
+        66,
+        70
+      ],
+      "mAs": [
+        16,
+        20
+      ],
+      "sidInch": null,
+      "grid": null,
+      "gridNoteTh": "ใช้กริดในกรณีต้นขาใหญ่"
+    },
+    "tipTh": "ตารางหน้า 7 ระบุ 'ใช้กริดในกรณีต้นขาใหญ่' (ไม่ระบุ SID) · หน้า 64 แสดงตัวอย่างการจัดท่าแยก Lateral distal/proximal femur",
+    "confusableWith": [
+      "lower-leg-ap",
+      "lower-leg-lateral",
+      "lower-femur-ap"
+    ],
+    "images": {
+      "photo": "/img/photo/lower-1-2-lower-femur-lateral.webp",
+      "kind": "photo",
+      "xray": "/img/xray/lower-1-2-lower-femur-lateral.webp"
+    }
   }
 ]

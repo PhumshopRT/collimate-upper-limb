@@ -8,10 +8,10 @@ export default defineConfig({
     registerType: "autoUpdate",
     includeAssets: ["favicon.svg", "icons/icon-192.png", "icons/icon-512.png"],
     manifest: {
-      name: "Collimate · Upper Limb Review",
+      name: "Collimate · Upper & Lower Limb Review",
       short_name: "Collimate",
       lang: "th",
-      description: "แฟลชการ์ดทบทวนการจัดท่าเอกซเรย์ Upper Limb ตั้งแต่นิ้วถึงข้อศอก",
+      description: "แฟลชการ์ดทบทวนการจัดท่าเอกซเรย์ Upper & Lower Limb รวม 91 การ์ด",
       theme_color: "#0D1015",
       background_color: "#0D1015",
       display: "standalone",
